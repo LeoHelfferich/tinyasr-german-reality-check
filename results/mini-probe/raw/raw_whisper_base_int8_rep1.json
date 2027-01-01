@@ -1,0 +1,105 @@
+{
+ "model": "faster-whisper-base-int8",
+ "threads": 4,
+ "beam_size": 5,
+ "load_s": 0.35397332700085826,
+ "peak_rss_kb": 355860,
+ "items": [
+  {
+   "id": "b1_01",
+   "text": "Der marokkanische Sultan baut die Stadt als DLB da wieder auf, und sie wurde von Spanischen Händeln die dort Handelstützpunkte einrichteten Casablanca genannt.",
+   "infer_s": 0.5044274710089667,
+   "audio_s": 8.58
+  },
+  {
+   "id": "b1_02",
+   "text": "Zunächst einmal tragen die meisten Reiter Reitstiefil mit einem Absatz und einer Glatte in rechts schmalen Sohle.",
+   "infer_s": 0.4804485800123075,
+   "audio_s": 8.28
+  },
+  {
+   "id": "b1_03",
+   "text": "Ihre diskriminierte Abwehr, Ballkontrolle und exzellentes Teamburg zeichneten sie aus und machten klar, dass dies das Team war, das haben besiegen musste.",
+   "infer_s": 0.5836063180031488,
+   "audio_s": 13.62
+  },
+  {
+   "id": "b1_04",
+   "text": "Verkehrsfluss ist die Untersuchung der Bewegung einzelner Fahrer und Fahrzeuge zwischen zwei Punkte und der Interaktionen, die zwischen beiden Stadt finden.",
+   "infer_s": 0.8483537360007176,
+   "audio_s": 11.58
+  },
+  {
+   "id": "b2_01",
+   "text": "Wir ermöglichen den Pull-Request, sobald die CD-Pipeline-Konist.",
+   "infer_s": 0.4670919719937956,
+   "audio_s": 5.208
+  },
+  {
+   "id": "b2_02",
+   "text": "Der Kubernetes-Cluster im Staging-Deployment braucht noch ein Update.",
+   "infer_s": 0.4461436579877045,
+   "audio_s": 5.088
+  },
+  {
+   "id": "b2_03",
+   "text": "Nach der ARG-Eballazion besprechen wir die Ergebnisse im Sprint-Review.",
+   "infer_s": 0.431934205989819,
+   "audio_s": 4.992
+  },
+  {
+   "id": "b2_04",
+   "text": "Die neue Lösung muss DSG-Fo-Conform sein, bevor wir sie bei Kunden ausrollen.",
+   "infer_s": 0.48830026100040413,
+   "audio_s": 6.504
+  },
+  {
+   "id": "b3_01",
+   "text": "Die Rechnung beträgt 14.350 Euro und 80 Cent und ist bis zum Monatsende fällig.",
+   "infer_s": 0.43100776500068605,
+   "audio_s": 7.872
+  },
+  {
+   "id": "b3_02",
+   "text": "Der Termin ist am 3. Januar 2027 um 8 Uhr 45.",
+   "infer_s": 0.42627024999819696,
+   "audio_s": 6.12
+  },
+  {
+   "id": "b3_03",
+   "text": "Bitte installieren sie Version 3.14.2, die Verfügbarkeit liegt bei 99,95%.",
+   "infer_s": 0.4484135250095278,
+   "audio_s": 9.36
+  },
+  {
+   "id": "b3_04",
+   "text": "Das Ticket 8.40.291 geht an die Postleizahlen 9.052 in Erlangen.",
+   "infer_s": 0.4122718819999136,
+   "audio_s": 8.136
+  },
+  {
+   "id": "b4_01",
+   "text": "Es wird auch alle Tage, was in Wasser kamen. Werden und woher in den Land wieder hier ist, war in Luft zu basteln.",
+   "infer_s": 0.458652199988137,
+   "audio_s": 11.16
+  },
+  {
+   "id": "b4_02",
+   "text": "Seit der Gründung von Affektion, ich sprich 100 kg und 30 kg Faragleichung, viel von deinen individuellen Charaktion seiner Identität zu bewahren.",
+   "infer_s": 0.44969569900422357,
+   "audio_s": 9.96
+  },
+  {
+   "id": "b4_03",
+   "text": "Während des von der Maube-Wedung organisiert unabhängig sein kann, sich führt eine Stiftung zusammen in der Stadt zu spüten, die hochheißen Häuschen zuvor, kameräfe und ja, Lofi, der dritte.",
+   "infer_s": 0.5462740090006264,
+   "audio_s": 11.58
+  },
+  {
+   "id": "b4_04",
+   "text": "Sie tryt ein Bindung her, die einen Mekananda und Sonnenkristallegüler zwarfen, und hofft nur die einen, der die Kappen innen kann.",
+   "infer_s": 0.49845712700334843,
+   "audio_s": 7.32
+  }
+ ]
+}

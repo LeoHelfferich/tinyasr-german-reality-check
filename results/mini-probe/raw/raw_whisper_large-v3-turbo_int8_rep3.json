@@ -1,0 +1,105 @@
+{
+ "model": "faster-whisper-large-v3-turbo-int8",
+ "threads": 4,
+ "beam_size": 5,
+ "load_s": 2.2804779519938165,
+ "peak_rss_kb": 2059440,
+ "items": [
+  {
+   "id": "b1_01",
+   "text": "Der marokkanische Sultan baute die Stadt als Daelbeda wieder auf und sie wurde von spanischen Händlern, die dort Handelsstützpunkte einrichteten, Casablanca genannt.",
+   "infer_s": 3.2319333990017185,
+   "audio_s": 8.58
+  },
+  {
+   "id": "b1_02",
+   "text": "Zunächst einmal tragen die meisten Re Reitstiefen mit einem Absatzatz und einer glatten, recht schmalen Sohle.",
+   "infer_s": 2.894186774006812,
+   "audio_s": 8.28
+  },
+  {
+   "id": "b1_03",
+   "text": "Ihre disziplinierte Abwehr, Ballkontrolle und exzellentes Teamwork zeichneten sie aus und machten klar, dass dies das Team war, das man besiegen musste.",
+   "infer_s": 3.037455397003214,
+   "audio_s": 13.62
+  },
+  {
+   "id": "b1_04",
+   "text": "Verkehrsfluss ist die Untersuchung der Bewegung einzelner Fahrer und Fahrzeuge zwischen zwei Punkten und der Interaktionen, die zwischen beiden stattfinden.",
+   "infer_s": 2.9613803009997355,
+   "audio_s": 11.58
+  },
+  {
+   "id": "b2_01",
+   "text": "Wir merchen den Pull-Request, sobald die CI-CD-Pipeline grün ist.",
+   "infer_s": 2.7691905079991557,
+   "audio_s": 5.208
+  },
+  {
+   "id": "b2_02",
+   "text": "Der Kubernetes-Cluster im Staging Deployment braucht noch ein Update.",
+   "infer_s": 2.709826421996695,
+   "audio_s": 5.088
+  },
+  {
+   "id": "b2_03",
+   "text": "Nach der RAG-Evaluation besprechen wir die Ergebnisse im Sprint Review.",
+   "infer_s": 2.964180049006245,
+   "audio_s": 4.992
+  },
+  {
+   "id": "b2_04",
+   "text": "Die neue Lösung muss DSGVO-konform sein, bevor wir sie bei Kunden ausrollen.",
+   "infer_s": 2.7894749359984417,
+   "audio_s": 6.504
+  },
+  {
+   "id": "b3_01",
+   "text": "Die Rechnung beträgt 14.350,80 Euro und ist bis zum Monatsende fällig.",
+   "infer_s": 2.7582189359964104,
+   "audio_s": 7.872
+  },
+  {
+   "id": "b3_02",
+   "text": "Der Termin ist am 3. Januar 2027 um 8 Uhr 45.",
+   "infer_s": 2.6114568049961235,
+   "audio_s": 6.12
+  },
+  {
+   "id": "b3_03",
+   "text": "Bitte installieren Sie Version 3.14.2, die Verfügbarkeit liegt bei 99,95%.",
+   "infer_s": 2.9547466969961533,
+   "audio_s": 9.36
+  },
+  {
+   "id": "b3_04",
+   "text": "Das Ticket 48.291 geht an die Postleitzahl 91052 in Erlangen.",
+   "infer_s": 2.7893153610057198,
+   "audio_s": 8.136
+  },
+  {
+   "id": "b4_01",
+   "text": "Er griff auch alles an, was im Wasser kam. Selbst ein roter Linusaurier wie der Kiel war ihm nicht gewandt.",
+   "infer_s": 2.873883134991047,
+   "audio_s": 11.16
+  },
+  {
+   "id": "b4_02",
+   "text": "Seit der Gründung von Avention in 1537 ist es Paraguay gelungen, viel von seinen indigenen Charakter und seiner Identität zu bewahren.",
+   "infer_s": 2.937494872996467,
+   "audio_s": 9.96
+  },
+  {
+   "id": "b4_03",
+   "text": "Während des von der Maubewegung organisierten Unabhängigkeitskampfes führte eine Friedensversammlung in der Stadtbegründung des obersten Häusens zu Pua Tamathese Nealofi III.",
+   "infer_s": 2.97466762100521,
+   "audio_s": 11.58
+  },
+  {
+   "id": "b4_04",
+   "text": "Die Kweikerbillen miteinander und die Kweikerbillen miteinander und die Kweikerbillen miteinander und die Kweikerbillen miteinander und die Kweikerbillen miteinander und die Kweikerbillen miteinander und die Kweikerbillen miteinander und die Kweikerbillen miteinander und die Kweikerbillen miteinander und die Kweikerbillen miteinander und die Kweikerbillen miteinander und die Kweikerbillen miteinander und die Kweikerbillen miteinander und die Kweikerbillen miteinander und die Kweikerbillen miteinander und die Kweikerbillen miteinander und die Kweikerbillen miteinander und die Kweikerbillen miteinander und die Kweikerbillen miteinander und die Kweikerbillen miteinander und die Kweikerbillen miteinander und die Kweikerbillen miteinander und die Kweikerbillen miteinander und die Kweikerbillen miteinander und die Kweikerbillen",
+   "infer_s": 3.9079642160068033,
+   "audio_s": 7.32
+  }
+ ]
+}

@@ -1,0 +1,699 @@
+{
+ "results": {
+  "TinyASR fr-de (INT4, beam=4)": {
+   "reps": [
+    {
+     "1_hochdeutsch": {
+      "wer_surface": 0.08536585365853659,
+      "wer_numnorm": 0.08536585365853659
+     },
+     "2_denglisch": {
+      "wer_surface": 0.06521739130434782,
+      "wer_numnorm": 0.06521739130434782
+     },
+     "3_zahlen": {
+      "wer_surface": 0.0625,
+      "wer_numnorm": 0.0
+     },
+     "4_telefon": {
+      "wer_surface": 0.3170731707317073,
+      "wer_numnorm": 0.3170731707317073
+     },
+     "gesamt": {
+      "wer_surface": 0.1511627906976744,
+      "wer_numnorm": 0.14285714285714285
+     },
+     "audio_s": 135.35999999999999,
+     "infer_s": 2.2382,
+     "speed_x": 60.47716915378429,
+     "peak_rss_mib": 97.85546875
+    }
+   ],
+   "disk_bytes": 32274593,
+   "disk_mb": 32.274593,
+   "disk_mib": 30.77945041656494
+  },
+  "faster-whisper tiny int8": {
+   "reps": [
+    {
+     "1_hochdeutsch": {
+      "wer_surface": 0.25609756097560976,
+      "wer_numnorm": 0.25609756097560976
+     },
+     "2_denglisch": {
+      "wer_surface": 0.41304347826086957,
+      "wer_numnorm": 0.41304347826086957
+     },
+     "3_zahlen": {
+      "wer_surface": 0.4791666666666667,
+      "wer_numnorm": 0.35714285714285715
+     },
+     "4_telefon": {
+      "wer_surface": 1.3414634146341464,
+      "wer_numnorm": 1.329268292682927
+     },
+     "gesamt": {
+      "wer_surface": 0.6705426356589147,
+      "wer_numnorm": 0.6507936507936508
+     },
+     "audio_s": 135.35999999999999,
+     "infer_s": 5.32127183098055,
+     "speed_x": 25.43752777520806,
+     "peak_rss_mib": 260.9453125
+    },
+    {
+     "1_hochdeutsch": {
+      "wer_surface": 0.2682926829268293,
+      "wer_numnorm": 0.2682926829268293
+     },
+     "2_denglisch": {
+      "wer_surface": 0.41304347826086957,
+      "wer_numnorm": 0.41304347826086957
+     },
+     "3_zahlen": {
+      "wer_surface": 0.4583333333333333,
+      "wer_numnorm": 0.3333333333333333
+     },
+     "4_telefon": {
+      "wer_surface": 1.3414634146341464,
+      "wer_numnorm": 1.329268292682927
+     },
+     "gesamt": {
+      "wer_surface": 0.6705426356589147,
+      "wer_numnorm": 0.6507936507936508
+     },
+     "audio_s": 135.35999999999999,
+     "infer_s": 5.294544631004101,
+     "speed_x": 25.565938042594084,
+     "peak_rss_mib": 261.9375
+    },
+    {
+     "1_hochdeutsch": {
+      "wer_surface": 0.3048780487804878,
+      "wer_numnorm": 0.3048780487804878
+     },
+     "2_denglisch": {
+      "wer_surface": 0.41304347826086957,
+      "wer_numnorm": 0.41304347826086957
+     },
+     "3_zahlen": {
+      "wer_surface": 0.4583333333333333,
+      "wer_numnorm": 0.3333333333333333
+     },
+     "4_telefon": {
+      "wer_surface": 1.3414634146341464,
+      "wer_numnorm": 1.329268292682927
+     },
+     "gesamt": {
+      "wer_surface": 0.6821705426356589,
+      "wer_numnorm": 0.6626984126984127
+     },
+     "audio_s": 135.35999999999999,
+     "infer_s": 5.259951714993804,
+     "speed_x": 25.734076534229068,
+     "peak_rss_mib": 260.296875
+    }
+   ],
+   "disk_bytes": 78203619,
+   "disk_mb": 78.203619,
+   "disk_mib": 74.58078289031982
+  },
+  "faster-whisper tiny float32": {
+   "reps": [
+    {
+     "1_hochdeutsch": {
+      "wer_surface": 0.2682926829268293,
+      "wer_numnorm": 0.2682926829268293
+     },
+     "2_denglisch": {
+      "wer_surface": 0.41304347826086957,
+      "wer_numnorm": 0.41304347826086957
+     },
+     "3_zahlen": {
+      "wer_surface": 0.4166666666666667,
+      "wer_numnorm": 0.2857142857142857
+     },
+     "4_telefon": {
+      "wer_surface": 0.7926829268292683,
+      "wer_numnorm": 0.7926829268292683
+     },
+     "gesamt": {
+      "wer_surface": 0.4883720930232558,
+      "wer_numnorm": 0.46825396825396826
+     },
+     "audio_s": 135.35999999999999,
+     "infer_s": 6.274816662975354,
+     "speed_x": 21.571945009755204,
+     "peak_rss_mib": 455.859375
+    }
+   ],
+   "disk_bytes": 78203619,
+   "disk_mb": 78.203619,
+   "disk_mib": 74.58078289031982
+  },
+  "faster-whisper base int8": {
+   "reps": [
+    {
+     "1_hochdeutsch": {
+      "wer_surface": 0.1951219512195122,
+      "wer_numnorm": 0.1951219512195122
+     },
+     "2_denglisch": {
+      "wer_surface": 0.1956521739130435,
+      "wer_numnorm": 0.1956521739130435
+     },
+     "3_zahlen": {
+      "wer_surface": 0.25,
+      "wer_numnorm": 0.07142857142857142
+     },
+     "4_telefon": {
+      "wer_surface": 0.8780487804878049,
+      "wer_numnorm": 0.8780487804878049
+     },
+     "gesamt": {
+      "wer_surface": 0.42248062015503873,
+      "wer_numnorm": 0.3968253968253968
+     },
+     "audio_s": 135.35999999999999,
+     "infer_s": 7.921348659001524,
+     "speed_x": 17.087999257068674,
+     "peak_rss_mib": 347.51953125
+    },
+    {
+     "1_hochdeutsch": {
+      "wer_surface": 0.1951219512195122,
+      "wer_numnorm": 0.1951219512195122
+     },
+     "2_denglisch": {
+      "wer_surface": 0.21739130434782608,
+      "wer_numnorm": 0.21739130434782608
+     },
+     "3_zahlen": {
+      "wer_surface": 0.2708333333333333,
+      "wer_numnorm": 0.09523809523809523
+     },
+     "4_telefon": {
+      "wer_surface": 2.6219512195121952,
+      "wer_numnorm": 1.4634146341463414
+     },
+     "gesamt": {
+      "wer_surface": 0.9844961240310077,
+      "wer_numnorm": 0.5952380952380952
+     },
+     "audio_s": 135.35999999999999,
+     "infer_s": 8.026501901011216,
+     "speed_x": 16.864133550251413,
+     "peak_rss_mib": 347.2109375
+    },
+    {
+     "1_hochdeutsch": {
+      "wer_surface": 0.17073170731707318,
+      "wer_numnorm": 0.17073170731707318
+     },
+     "2_denglisch": {
+      "wer_surface": 0.1956521739130435,
+      "wer_numnorm": 0.1956521739130435
+     },
+     "3_zahlen": {
+      "wer_surface": 0.25,
+      "wer_numnorm": 0.07142857142857142
+     },
+     "4_telefon": {
+      "wer_surface": 0.8292682926829268,
+      "wer_numnorm": 0.8292682926829268
+     },
+     "gesamt": {
+      "wer_surface": 0.3992248062015504,
+      "wer_numnorm": 0.373015873015873
+     },
+     "audio_s": 135.35999999999999,
+     "infer_s": 7.25917551702878,
+     "speed_x": 18.646745719602546,
+     "peak_rss_mib": 347.2578125
+    }
+   ],
+   "disk_bytes": 147882941,
+   "disk_mb": 147.882941,
+   "disk_mib": 141.0321626663208
+  },
+  "faster-whisper base float32": {
+   "reps": [
+    {
+     "1_hochdeutsch": {
+      "wer_surface": 0.1951219512195122,
+      "wer_numnorm": 0.1951219512195122
+     },
+     "2_denglisch": {
+      "wer_surface": 0.2391304347826087,
+      "wer_numnorm": 0.2391304347826087
+     },
+     "3_zahlen": {
+      "wer_surface": 0.25,
+      "wer_numnorm": 0.07142857142857142
+     },
+     "4_telefon": {
+      "wer_surface": 1.5365853658536586,
+      "wer_numnorm": 1.5365853658536586
+     },
+     "gesamt": {
+      "wer_surface": 0.6395348837209303,
+      "wer_numnorm": 0.6190476190476191
+     },
+     "audio_s": 135.35999999999999,
+     "infer_s": 10.152411721966928,
+     "speed_x": 13.332792611938649,
+     "peak_rss_mib": 658.1875
+    }
+   ],
+   "disk_bytes": 147882941,
+   "disk_mb": 147.882941,
+   "disk_mib": 141.0321626663208
+  },
+  "faster-whisper small int8": {
+   "reps": [
+    {
+     "1_hochdeutsch": {
+      "wer_surface": 0.0975609756097561,
+      "wer_numnorm": 0.0975609756097561
+     },
+     "2_denglisch": {
+      "wer_surface": 0.08695652173913043,
+      "wer_numnorm": 0.08695652173913043
+     },
+     "3_zahlen": {
+      "wer_surface": 0.08333333333333333,
+      "wer_numnorm": 0.023809523809523808
+     },
+     "4_telefon": {
+      "wer_surface": 0.3902439024390244,
+      "wer_numnorm": 0.3902439024390244
+     },
+     "gesamt": {
+      "wer_surface": 0.18604651162790697,
+      "wer_numnorm": 0.17857142857142858
+     },
+     "audio_s": 135.35999999999999,
+     "infer_s": 14.979298115955316,
+     "speed_x": 9.036471465630303,
+     "peak_rss_mib": 791.84375
+    },
+    {
+     "1_hochdeutsch": {
+      "wer_surface": 0.0975609756097561,
+      "wer_numnorm": 0.0975609756097561
+     },
+     "2_denglisch": {
+      "wer_surface": 0.08695652173913043,
+      "wer_numnorm": 0.08695652173913043
+     },
+     "3_zahlen": {
+      "wer_surface": 0.08333333333333333,
+      "wer_numnorm": 0.023809523809523808
+     },
+     "4_telefon": {
+      "wer_surface": 0.36585365853658536,
+      "wer_numnorm": 0.36585365853658536
+     },
+     "gesamt": {
+      "wer_surface": 0.17829457364341086,
+      "wer_numnorm": 0.17063492063492064
+     },
+     "audio_s": 135.35999999999999,
+     "infer_s": 14.650504833000014,
+     "speed_x": 9.239272062154738,
+     "peak_rss_mib": 791.90234375
+    },
+    {
+     "1_hochdeutsch": {
+      "wer_surface": 0.0975609756097561,
+      "wer_numnorm": 0.0975609756097561
+     },
+     "2_denglisch": {
+      "wer_surface": 0.13043478260869565,
+      "wer_numnorm": 0.13043478260869565
+     },
+     "3_zahlen": {
+      "wer_surface": 0.10416666666666667,
+      "wer_numnorm": 0.047619047619047616
+     },
+     "4_telefon": {
+      "wer_surface": 0.34146341463414637,
+      "wer_numnorm": 0.34146341463414637
+     },
+     "gesamt": {
+      "wer_surface": 0.1821705426356589,
+      "wer_numnorm": 0.1746031746031746
+     },
+     "audio_s": 135.35999999999999,
+     "infer_s": 14.677031982981134,
+     "speed_x": 9.22257307587513,
+     "peak_rss_mib": 792.015625
+    }
+   ],
+   "disk_bytes": 486212372,
+   "disk_mb": 486.212372,
+   "disk_mib": 463.6882514953613
+  },
+  "faster-whisper small float32": {
+   "reps": [
+    {
+     "1_hochdeutsch": {
+      "wer_surface": 0.0975609756097561,
+      "wer_numnorm": 0.0975609756097561
+     },
+     "2_denglisch": {
+      "wer_surface": 0.06521739130434782,
+      "wer_numnorm": 0.06521739130434782
+     },
+     "3_zahlen": {
+      "wer_surface": 0.10416666666666667,
+      "wer_numnorm": 0.047619047619047616
+     },
+     "4_telefon": {
+      "wer_surface": 0.3780487804878049,
+      "wer_numnorm": 0.3780487804878049
+     },
+     "gesamt": {
+      "wer_surface": 0.1821705426356589,
+      "wer_numnorm": 0.1746031746031746
+     },
+     "audio_s": 135.35999999999999,
+     "infer_s": 31.00295586104039,
+     "speed_x": 4.366035309881501,
+     "peak_rss_mib": 2095.18359375
+    }
+   ],
+   "disk_bytes": 486212372,
+   "disk_mb": 486.212372,
+   "disk_mib": 463.6882514953613
+  },
+  "faster-whisper large-v3-turbo int8": {
+   "reps": [
+    {
+     "1_hochdeutsch": {
+      "wer_surface": 0.04878048780487805,
+      "wer_numnorm": 0.04878048780487805
+     },
+     "2_denglisch": {
+      "wer_surface": 0.021739130434782608,
+      "wer_numnorm": 0.021739130434782608
+     },
+     "3_zahlen": {
+      "wer_surface": 0.10416666666666667,
+      "wer_numnorm": 0.0
+     },
+     "4_telefon": {
+      "wer_surface": 0.23170731707317074,
+      "wer_numnorm": 0.23170731707317074
+     },
+     "gesamt": {
+      "wer_surface": 0.1124031007751938,
+      "wer_numnorm": 0.09523809523809523
+     },
+     "audio_s": 135.35999999999999,
+     "infer_s": 46.46473746698757,
+     "speed_x": 2.9131769031552373,
+     "peak_rss_mib": 2011.1171875
+    },
+    {
+     "1_hochdeutsch": {
+      "wer_surface": 0.04878048780487805,
+      "wer_numnorm": 0.04878048780487805
+     },
+     "2_denglisch": {
+      "wer_surface": 0.021739130434782608,
+      "wer_numnorm": 0.021739130434782608
+     },
+     "3_zahlen": {
+      "wer_surface": 0.10416666666666667,
+      "wer_numnorm": 0.0
+     },
+     "4_telefon": {
+      "wer_surface": 0.23170731707317074,
+      "wer_numnorm": 0.23170731707317074
+     },
+     "gesamt": {
+      "wer_surface": 0.1124031007751938,
+      "wer_numnorm": 0.09523809523809523
+     },
+     "audio_s": 135.35999999999999,
+     "infer_s": 45.50906355393818,
+     "speed_x": 2.9743525669248023,
+     "peak_rss_mib": 2011.22265625
+    },
+    {
+     "1_hochdeutsch": {
+      "wer_surface": 0.07317073170731707,
+      "wer_numnorm": 0.07317073170731707
+     },
+     "2_denglisch": {
+      "wer_surface": 0.021739130434782608,
+      "wer_numnorm": 0.021739130434782608
+     },
+     "3_zahlen": {
+      "wer_surface": 0.10416666666666667,
+      "wer_numnorm": 0.0
+     },
+     "4_telefon": {
+      "wer_surface": 1.3902439024390243,
+      "wer_numnorm": 1.3902439024390243
+     },
+     "gesamt": {
+      "wer_surface": 0.4883720930232558,
+      "wer_numnorm": 0.4801587301587302
+     },
+     "audio_s": 135.35999999999999,
+     "infer_s": 47.16537543000595,
+     "speed_x": 2.8699018881101885,
+     "peak_rss_mib": 2011.171875
+    }
+   ],
+   "disk_bytes": 1621665983,
+   "disk_mb": 1621.665983,
+   "disk_mib": 1546.5411977767944
+  },
+  "faster-whisper large-v3-turbo float32": {
+   "reps": [
+    {
+     "1_hochdeutsch": {
+      "wer_surface": 0.04878048780487805,
+      "wer_numnorm": 0.04878048780487805
+     },
+     "2_denglisch": {
+      "wer_surface": 0.021739130434782608,
+      "wer_numnorm": 0.021739130434782608
+     },
+     "3_zahlen": {
+      "wer_surface": 0.10416666666666667,
+      "wer_numnorm": 0.0
+     },
+     "4_telefon": {
+      "wer_surface": 0.21951219512195122,
+      "wer_numnorm": 0.21951219512195122
+     },
+     "gesamt": {
+      "wer_surface": 0.10852713178294573,
+      "wer_numnorm": 0.09126984126984126
+     },
+     "audio_s": 135.35999999999999,
+     "infer_s": 100.41691086204082,
+     "speed_x": 1.3479801244430454,
+     "peak_rss_mib": 6648.40234375
+    }
+   ],
+   "disk_bytes": 1621665983,
+   "disk_mb": 1621.665983,
+   "disk_mib": 1546.5411977767944
+  }
+ },
+ "block3_keycheck": {
+  "TinyASR fr-de (INT4, beam=4)": [
+   {
+    "b3_01: Betrag 14.350,80 €": true,
+    "b3_02: Tag 3.": true,
+    "b3_02: Jahr 2027": true,
+    "b3_02: Uhrzeit 8:45": true,
+    "b3_03: Version 3.14.2": true,
+    "b3_03: 99,95 %": true,
+    "b3_04: Ticket 48291": true,
+    "b3_04: PLZ 91052": true
+   }
+  ],
+  "faster-whisper tiny int8": [
+   {
+    "b3_01: Betrag 14.350,80 €": true,
+    "b3_02: Tag 3.": true,
+    "b3_02: Jahr 2027": false,
+    "b3_02: Uhrzeit 8:45": true,
+    "b3_03: Version 3.14.2": false,
+    "b3_03: 99,95 %": false,
+    "b3_04: Ticket 48291": false,
+    "b3_04: PLZ 91052": false
+   },
+   {
+    "b3_01: Betrag 14.350,80 €": true,
+    "b3_02: Tag 3.": true,
+    "b3_02: Jahr 2027": false,
+    "b3_02: Uhrzeit 8:45": true,
+    "b3_03: Version 3.14.2": false,
+    "b3_03: 99,95 %": false,
+    "b3_04: Ticket 48291": false,
+    "b3_04: PLZ 91052": false
+   },
+   {
+    "b3_01: Betrag 14.350,80 €": true,
+    "b3_02: Tag 3.": true,
+    "b3_02: Jahr 2027": false,
+    "b3_02: Uhrzeit 8:45": true,
+    "b3_03: Version 3.14.2": false,
+    "b3_03: 99,95 %": false,
+    "b3_04: Ticket 48291": false,
+    "b3_04: PLZ 91052": false
+   }
+  ],
+  "faster-whisper tiny float32": [
+   {
+    "b3_01: Betrag 14.350,80 €": true,
+    "b3_02: Tag 3.": true,
+    "b3_02: Jahr 2027": false,
+    "b3_02: Uhrzeit 8:45": true,
+    "b3_03: Version 3.14.2": true,
+    "b3_03: 99,95 %": false,
+    "b3_04: Ticket 48291": false,
+    "b3_04: PLZ 91052": false
+   }
+  ],
+  "faster-whisper base int8": [
+   {
+    "b3_01: Betrag 14.350,80 €": true,
+    "b3_02: Tag 3.": true,
+    "b3_02: Jahr 2027": true,
+    "b3_02: Uhrzeit 8:45": true,
+    "b3_03: Version 3.14.2": true,
+    "b3_03: 99,95 %": true,
+    "b3_04: Ticket 48291": false,
+    "b3_04: PLZ 91052": false
+   },
+   {
+    "b3_01: Betrag 14.350,80 €": true,
+    "b3_02: Tag 3.": true,
+    "b3_02: Jahr 2027": true,
+    "b3_02: Uhrzeit 8:45": true,
+    "b3_03: Version 3.14.2": true,
+    "b3_03: 99,95 %": true,
+    "b3_04: Ticket 48291": false,
+    "b3_04: PLZ 91052": false
+   },
+   {
+    "b3_01: Betrag 14.350,80 €": true,
+    "b3_02: Tag 3.": true,
+    "b3_02: Jahr 2027": true,
+    "b3_02: Uhrzeit 8:45": true,
+    "b3_03: Version 3.14.2": true,
+    "b3_03: 99,95 %": true,
+    "b3_04: Ticket 48291": false,
+    "b3_04: PLZ 91052": false
+   }
+  ],
+  "faster-whisper base float32": [
+   {
+    "b3_01: Betrag 14.350,80 €": true,
+    "b3_02: Tag 3.": true,
+    "b3_02: Jahr 2027": true,
+    "b3_02: Uhrzeit 8:45": true,
+    "b3_03: Version 3.14.2": true,
+    "b3_03: 99,95 %": true,
+    "b3_04: Ticket 48291": false,
+    "b3_04: PLZ 91052": false
+   }
+  ],
+  "faster-whisper small int8": [
+   {
+    "b3_01: Betrag 14.350,80 €": true,
+    "b3_02: Tag 3.": true,
+    "b3_02: Jahr 2027": true,
+    "b3_02: Uhrzeit 8:45": true,
+    "b3_03: Version 3.14.2": true,
+    "b3_03: 99,95 %": true,
+    "b3_04: Ticket 48291": true,
+    "b3_04: PLZ 91052": true
+   },
+   {
+    "b3_01: Betrag 14.350,80 €": true,
+    "b3_02: Tag 3.": true,
+    "b3_02: Jahr 2027": true,
+    "b3_02: Uhrzeit 8:45": true,
+    "b3_03: Version 3.14.2": true,
+    "b3_03: 99,95 %": true,
+    "b3_04: Ticket 48291": true,
+    "b3_04: PLZ 91052": true
+   },
+   {
+    "b3_01: Betrag 14.350,80 €": true,
+    "b3_02: Tag 3.": true,
+    "b3_02: Jahr 2027": true,
+    "b3_02: Uhrzeit 8:45": true,
+    "b3_03: Version 3.14.2": true,
+    "b3_03: 99,95 %": true,
+    "b3_04: Ticket 48291": true,
+    "b3_04: PLZ 91052": true
+   }
+  ],
+  "faster-whisper small float32": [
+   {
+    "b3_01: Betrag 14.350,80 €": true,
+    "b3_02: Tag 3.": true,
+    "b3_02: Jahr 2027": true,
+    "b3_02: Uhrzeit 8:45": true,
+    "b3_03: Version 3.14.2": true,
+    "b3_03: 99,95 %": true,
+    "b3_04: Ticket 48291": true,
+    "b3_04: PLZ 91052": true
+   }
+  ],
+  "faster-whisper large-v3-turbo int8": [
+   {
+    "b3_01: Betrag 14.350,80 €": true,
+    "b3_02: Tag 3.": true,
+    "b3_02: Jahr 2027": true,
+    "b3_02: Uhrzeit 8:45": true,
+    "b3_03: Version 3.14.2": true,
+    "b3_03: 99,95 %": true,
+    "b3_04: Ticket 48291": true,
+    "b3_04: PLZ 91052": true
+   },
+   {
+    "b3_01: Betrag 14.350,80 €": true,
+    "b3_02: Tag 3.": true,
+    "b3_02: Jahr 2027": true,
+    "b3_02: Uhrzeit 8:45": true,
+    "b3_03: Version 3.14.2": true,
+    "b3_03: 99,95 %": true,
+    "b3_04: Ticket 48291": true,
+    "b3_04: PLZ 91052": true
+   },
+   {
+    "b3_01: Betrag 14.350,80 €": true,
+    "b3_02: Tag 3.": true,
+    "b3_02: Jahr 2027": true,
+    "b3_02: Uhrzeit 8:45": true,
+    "b3_03: Version 3.14.2": true,
+    "b3_03: 99,95 %": true,
+    "b3_04: Ticket 48291": true,
+    "b3_04: PLZ 91052": true
+   }
+  ],
+  "faster-whisper large-v3-turbo float32": [
+   {
+    "b3_01: Betrag 14.350,80 €": true,
+    "b3_02: Tag 3.": true,
+    "b3_02: Jahr 2027": true,
+    "b3_02: Uhrzeit 8:45": true,
+    "b3_03: Version 3.14.2": true,
+    "b3_03: 99,95 %": true,
+    "b3_04: Ticket 48291": true,
+    "b3_04: PLZ 91052": true
+   }
+  ]
+ }
+}

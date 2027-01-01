@@ -1,0 +1,491 @@
+{
+ "model": "faster-whisper tiny float32",
+ "threads": 4,
+ "beam_size": 5,
+ "temperature": 0.0,
+ "language": "de",
+ "load_s": 0.23772408500371967,
+ "peak_rss_kb": 476304,
+ "items": [
+  {
+   "id": "b1_01",
+   "text": "Für die Arche Pele und Sehen brauchen sie nicht unbedingt eine Jacht.",
+   "infer_s": 0.31418429499899503,
+   "audio_s": 7.26
+  },
+  {
+   "id": "b1_02",
+   "text": "Die Zusammensetzung dieser Kristalle entspricht der Zusammensetzung, die Morinbetroffener aus Tiere gefunden wurden, wenn man sie mittelsinfrarroach spektuch und plus betachen.",
+   "infer_s": 0.3829143040056806,
+   "audio_s": 10.56
+  },
+  {
+   "id": "b1_03",
+   "text": "Elemente wie Kalsium und Kahlium werden als Metall angesehen. Natürlich gibt es er andere Metalle wie Silber und Gold.",
+   "infer_s": 0.3430151609936729,
+   "audio_s": 10.8
+  },
+  {
+   "id": "b1_04",
+   "text": "6 Geiseln darunter die Kinder und älterer wurden wie auch die Philippinischen Fotografen frühzeitig frei gelassen.",
+   "infer_s": 0.34955932199954987,
+   "audio_s": 6.84
+  },
+  {
+   "id": "b1_05",
+   "text": "Die Zeit der drei Königreiche war eine der Blutigsten erbrochen in der Geschichte des alten China. Tausende von Menschen starben im Kampf, um dem höchstend drohen in großen Palast von Sie an.",
+   "infer_s": 0.5892225160059752,
+   "audio_s": 13.86
+  },
+  {
+   "id": "b1_06",
+   "text": "Im Norden ist die Region von der Sahelzone begrenzt und im Lüden und Westen vom Atlantischen Ozean.",
+   "infer_s": 0.5152634479891276,
+   "audio_s": 10.44
+  },
+  {
+   "id": "b1_07",
+   "text": "Nach einer zwei Wochen hatten die Amerikaner, die Französischem Befreiungsdrucken den Süden, Frankreich befreit und wann sich Richtung Deutschland.",
+   "infer_s": 0.3690215770038776,
+   "audio_s": 8.1
+  },
+  {
+   "id": "b1_08",
+   "text": "Forschungen im 20. Jahrhundert haben gezeigt, dass es zwei politischen Variationen gibt, versteckt und explizitiert.",
+   "infer_s": 0.3366358690109337,
+   "audio_s": 9.72
+  },
+  {
+   "id": "b1_09",
+   "text": "Wer in hohen Breiten oder über Gebirgs-Passe fahren will, sollte mit Schnee eis und Temperaturen unter dem Gefliepunkt rechnen.",
+   "infer_s": 0.37398828999721445,
+   "audio_s": 6.48
+  },
+  {
+   "id": "b1_10",
+   "text": "Der Nuclearbehörde von Japanz gefolgen Radioaktivis-C-Sium und Jord im Atomkraftwerk festgestellt.",
+   "infer_s": 0.3643173220043536,
+   "audio_s": 6.36
+  },
+  {
+   "id": "b1_11",
+   "text": "Das 1976 wurden 30 Prozent von Machu Picchu restauriert und die Restaurierungsarbeiten dauern bis heute an.",
+   "infer_s": 0.33455662499181926,
+   "audio_s": 11.52
+  },
+  {
+   "id": "b1_12",
+   "text": "Pflanzen produzieren ihre Nahrung über die Sonne durch Fotosynthese, auch so dem Spenden sie schatten.",
+   "infer_s": 0.34682771500956733,
+   "audio_s": 6.36
+  },
+  {
+   "id": "b1_13",
+   "text": "Die Kreuzfahrten nach St. Petersburg bieten auch Zeit für einen Aufenthalte in der Stadt. Kreuzfahrt-Passagiere sind von der Wiesungspflicht befreut, siehe Bedingungen.",
+   "infer_s": 0.4076699319994077,
+   "audio_s": 12.48
+  },
+  {
+   "id": "b1_14",
+   "text": "Es gibt Familienstände, die manchmal überlaufen sind, mit einer schönen Einkostromenade entlang der Küste, das Schwimmen ist hier sicher.",
+   "infer_s": 0.3458069150074152,
+   "audio_s": 12.18
+  },
+  {
+   "id": "b1_15",
+   "text": "Das Lanzen sehen ehren natürlich nun umgebung am besten aus, wie der stehen sie also, der Versuchung auch nur ein Exemplar zu entfernen.",
+   "infer_s": 0.3345206319936551,
+   "audio_s": 12.96
+  },
+  {
+   "id": "b1_16",
+   "text": "Es ist also möglich, dass der Vermärk einfach als Kennzeichnung hinzugefügt wurde.",
+   "infer_s": 0.30669916000624653,
+   "audio_s": 12.84
+  },
+  {
+   "id": "b1_17",
+   "text": "Die derzeitige sind atoren und agentinische Fels Lady Christina Fernandeste Kirschner glaubt gestern Abend in der Lablata einer statt 50 Kilometer von Guinness Eierers entfernt ihr Präsidentschaftskantbertur bekannt.",
+   "infer_s": 0.4019873390061548,
+   "audio_s": 12.42
+  },
+  {
+   "id": "b1_18",
+   "text": "Seien rum als ekizientum des Luxes begann ungefährm 400 nach Christus und dauerte bis ungefährende von der noch Christus an.",
+   "infer_s": 0.3664304800040554,
+   "audio_s": 7.44
+  },
+  {
+   "id": "b1_19",
+   "text": "Die Oberflächen des Mondes bestehen aus Gestein und Stopp. Die äußere Schicht des Mondes wird als größte Bezeichnet.",
+   "infer_s": 0.35997958898951765,
+   "audio_s": 7.26
+  },
+  {
+   "id": "b1_20",
+   "text": "Während der Revolutionskämpfe Form die 13 Bundesstaaten auf Basis des Bundesvertrags zu erst eine schwache Zentrale Gerung, die nur aus dem Kongress bestand.",
+   "infer_s": 0.38421526200545486,
+   "audio_s": 8.88
+  },
+  {
+   "id": "b2_01",
+   "text": "Wir mörchen den Polerequest, sobald die CREC die Pipeline koinnest.",
+   "infer_s": 0.33539718099927995,
+   "audio_s": 5.208
+  },
+  {
+   "id": "b2_02",
+   "text": "Der Kubernetes-Kluster entsteht in die Plument braucht noch ein Update.",
+   "infer_s": 0.3009941360069206,
+   "audio_s": 5.088
+  },
+  {
+   "id": "b2_03",
+   "text": "Nach der RG-Ballorzion besprechen wir die Ergebnisse im Sprintreview.",
+   "infer_s": 0.3229529480013298,
+   "audio_s": 4.992
+  },
+  {
+   "id": "b2_04",
+   "text": "Die neue Lösung muss die SK-Fokonform sein, bevor wir sie bei Kunden ausrollen.",
+   "infer_s": 0.33500663700397126,
+   "audio_s": 6.504
+  },
+  {
+   "id": "b2_05",
+   "text": "Kannst du bitte den Hotfix auf den Releasebranstscherepieten und danach das Diploment anstossen?",
+   "infer_s": 0.33689576901088003,
+   "audio_s": 6.36
+  },
+  {
+   "id": "b2_06",
+   "text": "Im Dele Stand ab hat das Team beschlossen, das Featureflag für das neue Onboarding zu aktivieren.",
+   "infer_s": 0.32288238299952354,
+   "audio_s": 7.104
+  },
+  {
+   "id": "b2_07",
+   "text": "Unser Tech-Lieb möchte, dass wir vor dem Go-Life noch ein Lothesting im Backen durchführen.",
+   "infer_s": 0.36791429099685047,
+   "audio_s": 5.688
+  },
+  {
+   "id": "b2_08",
+   "text": "Die APE liefert einen Timeout, weil der Load balancer die Requests nicht richtig verteilt.",
+   "infer_s": 0.3357932009967044,
+   "audio_s": 7.08
+  },
+  {
+   "id": "b2_09",
+   "text": "Wir sollten das Legacy System refaktoren, bevor wir die Mikosebisse in die Cloud Migrieren.",
+   "infer_s": 0.3282634330098517,
+   "audio_s": 6.216
+  },
+  {
+   "id": "b2_10",
+   "text": "Bitte schicken wir die Slides für das Kickoff Meeting. Ich gebe dir danach Feedback zum Pitch.",
+   "infer_s": 0.3292803869990166,
+   "audio_s": 6.288
+  },
+  {
+   "id": "b2_11",
+   "text": "Das Monitoring zeigt, dass die Latenz nach dem Rollback wieder im grünen Bereich ist.",
+   "infer_s": 0.33293267799308524,
+   "audio_s": 5.592
+  },
+  {
+   "id": "b2_12",
+   "text": "Für das Frontend nutzen wir ein Framework mit zur Wasseitrendering und einem CDN für die Assets.",
+   "infer_s": 0.3542336670070654,
+   "audio_s": 7.032
+  },
+  {
+   "id": "b2_13",
+   "text": "Der Produkt unapriorisiert die User-Stores im Backluck, damit der Sprintskut realistisch bleibt.",
+   "infer_s": 0.36731814000813756,
+   "audio_s": 6.384
+  },
+  {
+   "id": "b2_14",
+   "text": "Nach dem Security audiert müssen wir die Credentialsrotieren und die Lux im Siem prüfen.",
+   "infer_s": 0.3398044170025969,
+   "audio_s": 6.192
+  },
+  {
+   "id": "b3_01",
+   "text": "Die Rechnung beträgt für 10305 Euro und 80 Cent und ist bis zum Monats Ende völlig.",
+   "infer_s": 0.33825316300499253,
+   "audio_s": 7.056
+  },
+  {
+   "id": "b3_02",
+   "text": "Der Termin ist am dritten Januar 27.28 Uhr um 8 Uhr 45 Uhr.",
+   "infer_s": 0.3180046939960448,
+   "audio_s": 7.032
+  },
+  {
+   "id": "b3_03",
+   "text": "Bitte installieren Sie Version 3.4.2, die verfügbarkeit liegt bei 99,95 Prozent.",
+   "infer_s": 0.3326517050008988,
+   "audio_s": 8.04
+  },
+  {
+   "id": "b3_04",
+   "text": "Das ticket 840.291 und 90 geht an die Postbleizei 9152 in Erlangen.",
+   "infer_s": 0.30510100298852194,
+   "audio_s": 9.552
+  },
+  {
+   "id": "b3_05",
+   "text": "Der Umsatz ist dem dritten Quartal um 12,4 Prozent auf 2,8 Millionen Euro gestiegen.",
+   "infer_s": 0.3338684999907855,
+   "audio_s": 6.768
+  },
+  {
+   "id": "b3_06",
+   "text": "Die Lieferung mit der Bestellen Nummer 739.2004 kostet 89 Euro und 9 und 90 Cent inklusive Mehrwertsteuer.",
+   "infer_s": 0.32837904201005585,
+   "audio_s": 11.448
+  },
+  {
+   "id": "b3_07",
+   "text": "Am 17. März 2006 und 20 findet das Meeting zwischen 14 Uhr 30 und 16 Uhr statt.",
+   "infer_s": 0.3070041260070866,
+   "audio_s": 7.44
+  },
+  {
+   "id": "b3_08",
+   "text": "Das Paket geht an die Hauptstraße 7 und 20 in 8, 0, 3, 3, 1 München.",
+   "infer_s": 0.3319101539964322,
+   "audio_s": 7.248
+  },
+  {
+   "id": "b3_09",
+   "text": "Wir erwarten 1.250 Teilnehmer und eine Auslastung von 780 Prozent.",
+   "infer_s": 0.31266021099872887,
+   "audio_s": 6.864
+  },
+  {
+   "id": "b3_10",
+   "text": "Der Vertrag läuft bis zum ein und 30. Dezember 2020 und kostet 499 Euro im Jahr.",
+   "infer_s": 0.3248901759943692,
+   "audio_s": 9.432
+  },
+  {
+   "id": "b3_11",
+   "text": "Bitte überweisen Sie 236 Euro und 45 Cent bis zum 9. April auf unser Konto.",
+   "infer_s": 0.3342853490030393,
+   "audio_s": 7.488
+  },
+  {
+   "id": "b3_12",
+   "text": "Das Update auf Version Lf.8.0 senkt die Fehlerquote von 3,2 auf 0,7 Prozent.",
+   "infer_s": 0.34062150699901395,
+   "audio_s": 8.352
+  },
+  {
+   "id": "b3_13",
+   "text": "Ticket 10.5 von der 83 wurde um 19 Uhr 5 geschlossen, die Bearbeitung dauerte 2 und 40 Minuten.",
+   "infer_s": 0.34945019900624175,
+   "audio_s": 8.376
+  },
+  {
+   "id": "b3_14",
+   "text": "Rufen Sie uns unter 0 9 1 3 1 4 5 6 7 8 9 an. Unser Büro ist von 9 bis 17 Uhr geöffnet.",
+   "infer_s": 0.3669501870026579,
+   "audio_s": 11.088
+  },
+  {
+   "id": "b4_01",
+   "text": "Wir sind in der liebsten Sportpartelühe und die Pfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeilfeil",
+   "infer_s": 0.9189850450056838,
+   "audio_s": 10.2
+  },
+  {
+   "id": "b4_02",
+   "text": "Rieb, Rieb, Kiran, Erleg, Rieb, Erleg, Erleg, Erleg, Erleg, Erleg, Erleg, Erleg, Erleg, Erleg, Erleg, Erleg, Erleg, Erleg, Erleg.",
+   "infer_s": 0.43475737200060394,
+   "audio_s": 10.26
+  },
+  {
+   "id": "b4_03",
+   "text": "Wir haben Goma einigermaßen, wie gesagt, dass die E-Dragung nach Kota-Koma so zählen kann, wie er sich in den Stand sehen, dass die Politik nicht im Urandauer nicht kentet wird.",
+   "infer_s": 0.4231056599965086,
+   "audio_s": 10.2
+  },
+  {
+   "id": "b4_04",
+   "text": "Nathasikot-Ibe-Wönen-Zutrohnen-Zutrohnen-Zutrohnen-Zutrohnen-Zutrohnen-Zutrohnen-Zutrohnen-Zutrohnen-Zutrohnen.",
+   "infer_s": 0.4744951260072412,
+   "audio_s": 8.22
+  },
+  {
+   "id": "b4_05",
+   "text": "Hier ist für die Manzbamöke, die 1. Konzern mit der Bögel. Hier hat Leidensraum mit der Bögel, hier hat Leidensraum mit der Bögel.",
+   "infer_s": 0.3826848620083183,
+   "audio_s": 8.4
+  },
+  {
+   "id": "b4_06",
+   "text": "Das Internet verwildert sowohl in der Nähe der Masse von mir in der Sitzung. Ich auch der Prischenmenschwischen von mir in der Sitzung.",
+   "infer_s": 0.466498613008298,
+   "audio_s": 13.08
+  },
+  {
+   "id": "b4_07",
+   "text": "Weitere Themen, Akkertagesordnung, in Wahrheit und direkten wir noch verblieben, und leider der Welt. Und die Gemeinsam der Welt, die wir die Welt entwickeln können, und die wir die Welt entwickeln können. Und die wir die Welt entwickeln können.",
+   "infer_s": 0.48307697199925315,
+   "audio_s": 11.88
+  },
+  {
+   "id": "b4_08",
+   "text": "Die Durchfahrt ist sehr unter der drücke Betriebsprinzenmeter. Die Vorreifen wird in Agütsverkräden sein. Es wird in die Zweik, der sich in der Zweik der Betriebsverkräden sein.",
+   "infer_s": 0.43342323099204805,
+   "audio_s": 10.86
+  },
+  {
+   "id": "b4_09",
+   "text": "Man sieht es aus der in der rüberliegenden Klaren, wenn der Stönen, wenn der Stönen, wenn der Stönen ist, wenn der Stönen ist, wenn der Stönen ist, wenn der Stönen ist, wenn der Stönen ist, wenn der Stönen ist, wenn der Stönen ist.",
+   "infer_s": 0.5810621159907896,
+   "audio_s": 10.5
+  },
+  {
+   "id": "b4_10",
+   "text": "Diese deutsche Prakwanke in heißen Autorin Mandeln hat nicht nur der andere Mäste. Die liebte Korken fassen Häuser, die da losgibt, einer sehr starken Karte.",
+   "infer_s": 0.4170635880000191,
+   "audio_s": 9.06
+  },
+  {
+   "id": "b4_11",
+   "text": "Der Begriff Wandskür wird von Entdemologen zu einem vermeiden Sinn für diese Entdeckung zu verwenden.",
+   "infer_s": 0.3446973899990553,
+   "audio_s": 9.84
+  },
+  {
+   "id": "b4_12",
+   "text": "Die meisten modernen Forschungskriegskriegskriegskriegskriegskriegskriegskriegskriegskriegskriegskriegskriegskriegskriegskriegskriegskriegs.",
+   "infer_s": 0.44225401399307884,
+   "audio_s": 7.68
+  },
+  {
+   "id": "b4_13",
+   "text": "Er war nix, dr. in der nahe, die den leistigen Medikalenka einzulehnt und dann schnappt, sogar wenn in der Zeit ein kamenwürzchen so vorzige.",
+   "infer_s": 0.4001439779967768,
+   "audio_s": 8.04
+  },
+  {
+   "id": "b4_14",
+   "text": "Es läuft gegen die Fraktionen, kann es vom Lachheim für Siegel ist, dass die�üte gedreuert. Man ist in Lachheim für Siegel, dass die�üte gedreuert wird, dass die�üte gedreuert wird, dass die�üte gedreuert wird. Und dass man die�üte gedreuert wird, dass die�üte gedreuert wird.",
+   "infer_s": 0.5775304350099759,
+   "audio_s": 13.92
+  },
+  {
+   "id": "b4_15",
+   "text": "Ab hier ist hier auf den Insel mit Polen. Wir liegen in der Hauptstadt von Zahnauer in Weiß, seine Einwohner deutlich nach unter 50.000 Euro.",
+   "infer_s": 0.41323870500491466,
+   "audio_s": 11.1
+  },
+  {
+   "id": "b4_16",
+   "text": "Aber den können die Spiele im Westerloch von der Langsamen kommen die Katzion, das kann ich nicht mehr sein, sondern die Kreiskärer in der Nähe.",
+   "infer_s": 0.3758418130018981,
+   "audio_s": 7.2
+  },
+  {
+   "id": "b4_17",
+   "text": "Der Archipel ist 120 km los mit der Halbensee. Die Größe ist in die Ort einigen. Die Blumen will erlerfeit fährt.",
+   "infer_s": 0.3905544209992513,
+   "audio_s": 8.58
+  },
+  {
+   "id": "b4_18",
+   "text": "Und Wetter ist der damalbe Flüssigerik gefällt, dass es eine Menge von den Pärzschiedensplähen oder Kärlensplähen ist. Hierher um oder ein Flüsserlensplähen zu verurteilen.",
+   "infer_s": 0.4437268790061353,
+   "audio_s": 9.36
+  },
+  {
+   "id": "b4_19",
+   "text": "Die Keringer, die Amtspanne ist, dass die Konsektiver als die vorhanden Lebensfahrt. Hier der Mensch hat das für den Pär abzugeruhen und für die nächsten Fönnen.",
+   "infer_s": 0.42983421101234853,
+   "audio_s": 13.32
+  },
+  {
+   "id": "b4_20",
+   "text": "Die Warnung, die mit dem Kühlschrank der Wachsung kamen, dann kann man vor Kurze wieder dorthin sein.",
+   "infer_s": 0.3365368189988658,
+   "audio_s": 10.62
+  },
+  {
+   "id": "leo_01",
+   "text": "Wir müssen den Paul request noch vor dem Sprintreview Merchant sobald die CI-CD-Pyplan aufsteigen, ruinust.",
+   "infer_s": 0.3434589370008325,
+   "audio_s": 6.17
+  },
+  {
+   "id": "leo_02",
+   "text": "Für die Rage-Volzion testen wir zwei Embedding-Modelle im Kubernetes-Kluster. Aber die Lösung muss komplett, die es Gefahr ohne Konform bleiben.",
+   "infer_s": 0.37871857901336625,
+   "audio_s": 9.07
+  },
+  {
+   "id": "leo_03",
+   "text": "Im nächsten Release ziehen wir das Featureflack hoch und schauen im Monitoring ob die Latenzbeisch pizzen lassen stabil bleibt.",
+   "infer_s": 0.3540382730134297,
+   "audio_s": 7.11
+  },
+  {
+   "id": "leo_04",
+   "text": "Die Rechnung über 14.300-50 Euro 80 Cent für ticket 480 von 91 geht an die Posseizahl 91-952 näher langen.",
+   "infer_s": 0.3655561299965484,
+   "audio_s": 10.87
+  },
+  {
+   "id": "leo_05",
+   "text": "Am dritten Januar 20, 27,840 spielen wir Version 3.14.2 ein, das Ziel sind 99,95% verfügbarkeit.",
+   "infer_s": 0.3520506859931629,
+   "audio_s": 11.96
+  },
+  {
+   "id": "leo_06",
+   "text": "Ich würde es abdrehen, dass die Pläument lief durch, aber beim Login hängt noch ein Timeout. Ich schoen mir gleich die Lachs an.",
+   "infer_s": 0.36068089300533757,
+   "audio_s": 8.11
+  },
+  {
+   "id": "leo_01_tel",
+   "text": "Wir müssen im Gehreizapporten sehen, dass wir schon dabei die CH55 an der Statien haben.",
+   "infer_s": 0.3246996450034203,
+   "audio_s": 6.17
+  },
+  {
+   "id": "leo_02_tel",
+   "text": "Für die Regie, weil ich die 6.5-indegien-Modagel in den Berind des Schrafters vergrüßen muss kompletten, die es gibt auf jeden Fall die Regie.",
+   "infer_s": 0.40768929399200715,
+   "audio_s": 9.07
+  },
+  {
+   "id": "leo_03_tel",
+   "text": "Nächste Rieße der Switchoff-Flet-Flet-Flet-Flet-Flet-Flet-Flet-Flet-Flet-Flet-Flet-Flet-Flet-Flet-Flet-Flet-Flet-Flet-Flet.",
+   "infer_s": 0.47109621900017373,
+   "audio_s": 7.11
+  },
+  {
+   "id": "leo_04_tel",
+   "text": "Ich bin über 15.99 Uhr, ich bin über 15.99 Uhr und ich bin über 15.99 Uhr und ich bin über 15.99 Uhr und ich bin über 15.99 Uhr.",
+   "infer_s": 0.3761344660015311,
+   "audio_s": 10.87
+  },
+  {
+   "id": "leo_05_tel",
+   "text": "Im dritten Januar 2020 schon 80. Spiel will in den 3.1-4.2-1, das Spiel will mein Land für Kolonais für 35.8.",
+   "infer_s": 0.38283466699067503,
+   "audio_s": 11.96
+  },
+  {
+   "id": "leo_06_tel",
+   "text": "Der Kultus-Up-Kultus-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-Helps-",
+   "infer_s": 0.9317226660059532,
+   "audio_s": 8.11
+  }
+ ]
+}

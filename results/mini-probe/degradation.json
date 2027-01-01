@@ -1,0 +1,18 @@
+{
+ "b4_01": {
+  "target_snr_db": 9.03,
+  "measured_snr_db": 9.03
+ },
+ "b4_02": {
+  "target_snr_db": 9.37,
+  "measured_snr_db": 9.37
+ },
+ "b4_03": {
+  "target_snr_db": 8.96,
+  "measured_snr_db": 8.96
+ },
+ "b4_04": {
+  "target_snr_db": 8.87,
+  "measured_snr_db": 8.87
+ }
+}

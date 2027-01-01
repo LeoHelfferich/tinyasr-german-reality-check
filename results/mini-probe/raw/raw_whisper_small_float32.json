@@ -1,0 +1,105 @@
+{
+ "model": "faster-whisper-small-float32",
+ "threads": 4,
+ "beam_size": 5,
+ "load_s": 1.1568508759955876,
+ "peak_rss_kb": 2145468,
+ "items": [
+  {
+   "id": "b1_01",
+   "text": "Der marokkanische Sultan baute die Stadt als Dar el Beda wieder auf und sie wurde von spanischen Händeln die dort Handelsstützpunkte einrichteten Casablanca genannt.",
+   "infer_s": 2.368360147011117,
+   "audio_s": 8.58
+  },
+  {
+   "id": "b1_02",
+   "text": "Zunächst einmal tragen die meisten Reiter Reitstiefel mit einem Absatz und einer glaten Rechtschmal in Sohle.",
+   "infer_s": 2.0114264830044704,
+   "audio_s": 8.28
+  },
+  {
+   "id": "b1_03",
+   "text": "Ihre listliche planierte Abwehr, Ballkontrolle und exzellentes Teamburg zeichneten sie aus und machten klar, dass dies das Team war, das man besiegen musste.",
+   "infer_s": 2.249533826005063,
+   "audio_s": 13.62
+  },
+  {
+   "id": "b1_04",
+   "text": "Verkehrsfluss ist die Untersuchung der Bewegung einzelner Fahrer und Fahrzeuge zwischen zwei Punkten und der Interaktionen, die zwischen beiden stattfinden.",
+   "infer_s": 2.0577667559991824,
+   "audio_s": 11.58
+  },
+  {
+   "id": "b2_01",
+   "text": "Wir mögen den Pull-Request, sobald die CI-CD Pipeline grün ist.",
+   "infer_s": 1.7471019890072057,
+   "audio_s": 5.208
+  },
+  {
+   "id": "b2_02",
+   "text": "Der Kubernetes Cluster im Staging Deployment braucht noch ein Update.",
+   "infer_s": 1.5365290170011576,
+   "audio_s": 5.088
+  },
+  {
+   "id": "b2_03",
+   "text": "Nach der RG-Evaluation besprechen wir die Ergebnisse im Sprint-Review.",
+   "infer_s": 1.6278887420048704,
+   "audio_s": 4.992
+  },
+  {
+   "id": "b2_04",
+   "text": "Die neue Lösung muss DSGFO-konform sein, bevor wir sie bei Kunden ausrollen.",
+   "infer_s": 1.646977288997732,
+   "audio_s": 6.504
+  },
+  {
+   "id": "b3_01",
+   "text": "Die Rechnung beträgt 14.350 Euro und 80 Cent und ist bis zum Monatsende fällig.",
+   "infer_s": 1.8136513969948282,
+   "audio_s": 7.872
+  },
+  {
+   "id": "b3_02",
+   "text": "Der Termin ist am 3. Januar 2027 um 8.45 Uhr.",
+   "infer_s": 1.64783048001118,
+   "audio_s": 6.12
+  },
+  {
+   "id": "b3_03",
+   "text": "Bitte installieren Sie Version 3.14.2, die verfügbarkeit liegt bei 99,95%.",
+   "infer_s": 1.7902053139987402,
+   "audio_s": 9.36
+  },
+  {
+   "id": "b3_04",
+   "text": "Das Dicket 48291 geht an die Postleitzahl 91052 in Erlangen.",
+   "infer_s": 1.7156770910078194,
+   "audio_s": 8.136
+  },
+  {
+   "id": "b4_01",
+   "text": "Er griff auch alles an, was im Wasser kam. Jetzt ein großer Limitarier, wie der Kiel, war ihm nicht gewachsen.",
+   "infer_s": 1.8666473379998934,
+   "audio_s": 11.16
+  },
+  {
+   "id": "b4_02",
+   "text": "Seit der Gründung von Affektion und bis 1737 ist Paraguay gelungen, viel von seinem individuellen Charakter und seiner Identität zu bewahren.",
+   "infer_s": 2.2137498569936724,
+   "audio_s": 9.96
+  },
+  {
+   "id": "b4_03",
+   "text": "Während des von der Maubewegung organisierten Unabhängigkeitskampffis wird eine Kutusversammlung in der Stadt bezüglich obersten Häuschen zu purer Kammerfäfe mehr losliegt der Dritte.",
+   "infer_s": 2.6329118790017674,
+   "audio_s": 11.58
+  },
+  {
+   "id": "b4_04",
+   "text": "Die zwei Verbindungen reagieren nebeneinander und formen Kristalle, die laut Vorgang eine Hochschule die Nähentätigkeit behindern können.",
+   "infer_s": 2.0766982560016913,
+   "audio_s": 7.32
+  }
+ ]
+}

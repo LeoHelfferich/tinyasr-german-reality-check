@@ -1,0 +1,490 @@
+{
+ "model": "TinyASR fr-de INT4",
+ "stderr": "langs=[\"fr\", \"de\"] threads=4 beam=4",
+ "rc": 0,
+ "wall_s": 12.640819178006495,
+ "peak_rss_kb": 106760,
+ "threads": 4,
+ "items": [
+  {
+   "id": "b1_01",
+   "text": "Für die Archipele und Sehen brauchen sie nicht unbedingt eine Yacht.",
+   "infer_s": 0.1277,
+   "audio_s": 7.26
+  },
+  {
+   "id": "b1_02",
+   "text": "Die Zusammensetzung dieser Kristalle entspricht der Zusammensetzung, die im Urin betroffene Haustiere gefunden wurden, wenn man sie mittels Infrarotspektropos bedacht.",
+   "infer_s": 0.1901,
+   "audio_s": 10.56
+  },
+  {
+   "id": "b1_03",
+   "text": "Elemente wie Calcium und Kalium werden als Metalle angesehen. Natürlich gibt es auch andere Metalle wie Silber und Gold.",
+   "infer_s": 0.17,
+   "audio_s": 10.8
+  },
+  {
+   "id": "b1_04",
+   "text": "Sechs Geiseln, darunter die Kinder und ältere wurden wie auch die philippinischen Fotografen frühzeitig freigelassen.",
+   "infer_s": 0.1254,
+   "audio_s": 6.84
+  },
+  {
+   "id": "b1_05",
+   "text": "Die Zeit der drei Königreiche war eine der blutigsten Epochen in der Geschichte des alten China. Tausende von Menschen starben im Kampf um den höchsten Thron im großen Palast von Xian.",
+   "infer_s": 0.2371,
+   "audio_s": 13.86
+  },
+  {
+   "id": "b1_06",
+   "text": "Im Norden ist die Region von der Sahelzone begrenzt und im Süden und Westen vom Atlantischen Ozean.",
+   "infer_s": 0.1705,
+   "audio_s": 10.44
+  },
+  {
+   "id": "b1_07",
+   "text": "Nach nur zwei Wochen hatten die Amerikaner und die französischen Befreiungstruppen den Süden Frankreich befreit und wandten sich in Richtung Deutschland.",
+   "infer_s": 0.1634,
+   "audio_s": 8.1
+  },
+  {
+   "id": "b1_08",
+   "text": "Forschungen im 20. Jahrhundert haben gezeigt, dass es zwei Pools genetischer Variationen gibt, versteckt und eprimiert.",
+   "infer_s": 0.1646,
+   "audio_s": 9.72
+  },
+  {
+   "id": "b1_09",
+   "text": "Wer in hohen Breiten oder über Gebirgspäße fahren will, sollte mit Schnee, Eis und Temperaturen unter dem Gefrierpunkt rechnen.",
+   "infer_s": 0.121,
+   "audio_s": 6.48
+  },
+  {
+   "id": "b1_10",
+   "text": "Der Nuklearbehörde von Japan zufolge wurden radioaktives Cäsium und J im Atomkraftwerk festgestellt.",
+   "infer_s": 0.1171,
+   "audio_s": 6.36
+  },
+  {
+   "id": "b1_11",
+   "text": "Bis 1976 wurden 30% von Machu Pichu restauriert, und die Restaurierungsarbeiten dauern bis heute an.",
+   "infer_s": 0.1827,
+   "audio_s": 11.52
+  },
+  {
+   "id": "b1_12",
+   "text": "Pflanzen produzieren ihre Nahrung über die Sonne durch Photosynthese, außerdem spenden sie Schatten.",
+   "infer_s": 0.1147,
+   "audio_s": 6.36
+  },
+  {
+   "id": "b1_13",
+   "text": "Die Kreuzfahrten nach St. Petersburg bieten auch Zeit für einen Aufenthalt in der Stadt. Kreuzfahrtpassagiere sind von der Visumspflicht befreit. Siehe Bedingungen.",
+   "infer_s": 0.2116,
+   "audio_s": 12.48
+  },
+  {
+   "id": "b1_14",
+   "text": "Es gibt Familienstrände, die manchmal überlaufen sind, mit einer schönen Einkaufspromonade entlang der Küste. Das Schwimmen ist hier sicher.",
+   "infer_s": 0.1864,
+   "audio_s": 12.18
+  },
+  {
+   "id": "b1_15",
+   "text": "Pflanzen sehen in ihre natürlichen Umgebung am besten aus. Widerstehen Sie also der Versuchung, auch nur ein Exemplar zu entfernen.",
+   "infer_s": 0.1932,
+   "audio_s": 12.96
+  },
+  {
+   "id": "b1_16",
+   "text": "Es ist also möglich, dass der Vermerk einfach als Kennzeichnung hinzugefügt wurde.",
+   "infer_s": 0.1187,
+   "audio_s": 12.84
+  },
+  {
+   "id": "b1_17",
+   "text": "Die derzeitige Senatorin und argentinische First Lady Christina Fernandez de Kirschner gab gestern Abend in delaplata einer Stadt 50 Kilometer von Buenos Aires entfernt ihre Präsidentschaftskandperatur bekannt.",
+   "infer_s": 0.2683,
+   "audio_s": 12.42
+  },
+  {
+   "id": "b1_18",
+   "text": "Sein Ruhm als Epiczentrum des Luxus begann ungefähr um 400 nach Christus und dauerte bis ungefähr 1100 nach Christus an.",
+   "infer_s": 0.1532,
+   "audio_s": 7.44
+  },
+  {
+   "id": "b1_19",
+   "text": "Die Oberflächen des Mondes bestehen aus Gestein und Staub. Die äußere Schicht des Mondes wird als Krüste bezeichnet.",
+   "infer_s": 0.1596,
+   "audio_s": 7.26
+  },
+  {
+   "id": "b1_20",
+   "text": "Während der Revolutionskämpfe formten die 13 Bundesstaaten auf Basis des Bundesvertrages zuerst eine schwache Zentralregierung, die nur aus dem Kongress bestand.",
+   "infer_s": 0.1822,
+   "audio_s": 8.88
+  },
+  {
+   "id": "b2_01",
+   "text": "Wir mergen den Pull-Request, sobald die CD-Pipeline grün ist.",
+   "infer_s": 0.105,
+   "audio_s": 5.208
+  },
+  {
+   "id": "b2_02",
+   "text": "Der Kubernetes Cluster im Staging Deployment braucht noch ein Update.",
+   "infer_s": 0.1011,
+   "audio_s": 5.088
+  },
+  {
+   "id": "b2_03",
+   "text": "Nach der RAG-Evaluation besprechen wir die Ergebnisse im Sprint Review.",
+   "infer_s": 0.1097,
+   "audio_s": 4.992
+  },
+  {
+   "id": "b2_04",
+   "text": "Die neue Lösung muss DSG vorkonformen sein, bevor wir sie bei Kunden ausrollen.",
+   "infer_s": 0.1277,
+   "audio_s": 6.504
+  },
+  {
+   "id": "b2_05",
+   "text": "Kannst du bitte den Rotfix auf den Releasebrancher picken und danach das Diploment anstoßen?",
+   "infer_s": 0.0788,
+   "audio_s": 6.36
+  },
+  {
+   "id": "b2_06",
+   "text": "Im Daily Standup hat das Team beschlossen, das Feature-Flag für das neue Onboarding zu aktivieren.",
+   "infer_s": 0.1284,
+   "audio_s": 7.104
+  },
+  {
+   "id": "b2_07",
+   "text": "Unser TechLeap möchte, dass wir vor dem GoLife noch ein Load-Testing im Backen durchführen.",
+   "infer_s": 0.1156,
+   "audio_s": 5.688
+  },
+  {
+   "id": "b2_08",
+   "text": "Die API liefert einen Timeout, weil der Loot-Balancer die Requests nicht richtig verteilt.",
+   "infer_s": 0.1309,
+   "audio_s": 7.08
+  },
+  {
+   "id": "b2_09",
+   "text": "Wir sollten das Legacy-System refaktoren, bevor wir die Mikroservices in die Cloud migrieren.",
+   "infer_s": 0.1178,
+   "audio_s": 6.216
+  },
+  {
+   "id": "b2_10",
+   "text": "Bitte schick mir die Slides für das Kick-Off-Meeting. Ich gebe dir danach Feedback zum Pitch.",
+   "infer_s": 0.119,
+   "audio_s": 6.288
+  },
+  {
+   "id": "b2_11",
+   "text": "Das Monitoring zeigt, dass die Latenz nach dem Rollback wieder im grünen Bereich ist.",
+   "infer_s": 0.1059,
+   "audio_s": 5.592
+  },
+  {
+   "id": "b2_12",
+   "text": "Für das Frontend nutzen wir ein Framework mit Server-Site-Rendering und einem CDN für die Assets.",
+   "infer_s": 0.1298,
+   "audio_s": 7.032
+  },
+  {
+   "id": "b2_13",
+   "text": "Der Product Ona priorisiert die User Stories im Butlook, damit der Sprint Scope realistisch bleibt.",
+   "infer_s": 0.1177,
+   "audio_s": 6.384
+  },
+  {
+   "id": "b2_14",
+   "text": "Nach dem Security-Audit müssen wir die Kredentials rotieren und die Logs im SIM prüfen.",
+   "infer_s": 0.1142,
+   "audio_s": 6.192
+  },
+  {
+   "id": "b3_01",
+   "text": "Die Rechnung beträgt 14350,80 € und ist bis zum Monatsende fällig.",
+   "infer_s": 0.1233,
+   "audio_s": 7.056
+  },
+  {
+   "id": "b3_02",
+   "text": "Der Termin ist am 3. Januar 2027 um 8:45 Uhr.",
+   "infer_s": 0.1195,
+   "audio_s": 7.032
+  },
+  {
+   "id": "b3_03",
+   "text": "Bitte installieren Sie Version 3.14.2. Die Verfügbarkeit liegt bei 99,95%.",
+   "infer_s": 0.1336,
+   "audio_s": 8.04
+  },
+  {
+   "id": "b3_04",
+   "text": "Das Ticket 48291 geht an die Postleitzahl 91052 in Erlangen.",
+   "infer_s": 0.1502,
+   "audio_s": 9.552
+  },
+  {
+   "id": "b3_05",
+   "text": "Der Umsatz ist im dritten Quartal um 12,4% auf 2,8 Millionen Euro gestiegen.",
+   "infer_s": 0.1198,
+   "audio_s": 6.768
+  },
+  {
+   "id": "b3_06",
+   "text": "Die Lieferung mit der Bestellnummer 739204 kostet 89,99 € inklusive Mehrwertsteuer.",
+   "infer_s": 0.1853,
+   "audio_s": 11.448
+  },
+  {
+   "id": "b3_07",
+   "text": "Am 17. März 2026 findet das Meeting zwischen 14:30 Uhr und 16 Uhr statt.",
+   "infer_s": 0.1415,
+   "audio_s": 7.44
+  },
+  {
+   "id": "b3_08",
+   "text": "Das Paket geht an die Hauptstraße 27 in 80331 München.",
+   "infer_s": 0.1386,
+   "audio_s": 7.248
+  },
+  {
+   "id": "b3_09",
+   "text": "Wir erwarten 1250 Teilnehmer und eine Auslastung von 87%.",
+   "infer_s": 0.1217,
+   "audio_s": 6.864
+  },
+  {
+   "id": "b3_10",
+   "text": "Der Vertrag läuft bis zum 31. Dezember 2026 und kostet 4990 € im Jahr.",
+   "infer_s": 0.1553,
+   "audio_s": 9.432
+  },
+  {
+   "id": "b3_11",
+   "text": "Bitte überweisen Sie 326,45 € bis zum 9. April auf unser Konto.",
+   "infer_s": 0.1326,
+   "audio_s": 7.488
+  },
+  {
+   "id": "b3_12",
+   "text": "Das Update auf Version 11.8.0 senkt die Fehlerquote von 3,2 auf 0,7%.",
+   "infer_s": 0.1514,
+   "audio_s": 8.352
+  },
+  {
+   "id": "b3_13",
+   "text": "Ticket 10583 wurde um 19:05 Uhr geschlossen. Die Bearbeitung dauerte 42 Minuten.",
+   "infer_s": 0.1453,
+   "audio_s": 8.376
+  },
+  {
+   "id": "b3_14",
+   "text": "Rufen Sie uns unter 09131456789 an. Unser Büro ist von 9 bis 17 Uhr geöffnet.",
+   "infer_s": 0.2284,
+   "audio_s": 11.088
+  },
+  {
+   "id": "b4_01",
+   "text": "Zu den beliebten Sportarten gehören Speedball, Basketball, Wolleball, Wasserball, Technik, Radi, Radfahren, Eishockey, Solote und Formel 1 Motorsport.",
+   "infer_s": 0.1908,
+   "audio_s": 10.2
+  },
+  {
+   "id": "b4_02",
+   "text": "Dies wird Spielen ermöglichen, Aktionen und Bewegungen in Videospielen zu steuern, indem sie das Gerät in der Licht bewegen.",
+   "infer_s": 0.1724,
+   "audio_s": 10.26
+  },
+  {
+   "id": "b4_03",
+   "text": "Während Goma einigermaßen sicher ist, sollte jeder Unterhalt außer Goma sorgfältig getan werden, um den Stand, der in der Provinz Nordkibu andauernden Kämpfe zu erfahren.",
+   "infer_s": 0.1778,
+   "audio_s": 10.2
+  },
+  {
+   "id": "b4_04",
+   "text": "Wasserstoffillionen sind Python, denen ihre Elektronen entzogen wurden, denn Wasserstoffatome bestehen aus einem Protonen auf dem Elektronen.",
+   "infer_s": 0.1492,
+   "audio_s": 8.22
+  },
+  {
+   "id": "b4_05",
+   "text": "Dieses Pediment war nötig, um Sandränke und Stände zu bilden, die als Lebensräume für Wildtiere dienten.",
+   "infer_s": 0.1446,
+   "audio_s": 8.4
+  },
+  {
+   "id": "b4_06",
+   "text": "Das Internet verbindet sowohl Elemente der Massenkommunikation, als auch der zwischenmenschlichen Kommunikation.",
+   "infer_s": 0.2113,
+   "audio_s": 13.08
+  },
+  {
+   "id": "b4_07",
+   "text": "Weitere Themen auf der Tagesordnung im wahrlichen Rettung der noch verbliebenen Wälder der Welt und die gemeinsame Nutzung von Technologien, die der Entwicklungsländern häufen sollen, auf dem unter Umweltschirm diese Weise zu wachsen.",
+   "infer_s": 0.2171,
+   "audio_s": 11.88
+  },
+  {
+   "id": "b4_08",
+   "text": "Die Durchfahrzeuge unter der Brücke beträgt 15 Meter. Die Bauarbeiten wurden im August 2011 abgeschlossen. Die Zahl gab es für den Verkehr erfolgte bis 1. März 2017.",
+   "infer_s": 0.188,
+   "audio_s": 10.86
+  },
+  {
+   "id": "b4_09",
+   "text": "Man sieht nicht außerdem darüber liegenden, klaren, wunderschönen Himmel und den zahlreichen anliegenden Bergen. Vom Innern der Höhle aus ist es sehr wenig, in dieser Welt zu sehen und zu werden.",
+   "infer_s": 0.1818,
+   "audio_s": 10.5
+  },
+  {
+   "id": "b4_10",
+   "text": "Viele deutsche Backwaren beinhalten außer den Mandeln, Haselnuss oder anderen Effekte. Die liebte Kurven passen häufig besonders gut zu einer krasse starken Kaffee.",
+   "infer_s": 0.1578,
+   "audio_s": 9.06
+  },
+  {
+   "id": "b4_11",
+   "text": "Der Begriff Wanzde wird von Emtymologen in einem formalen Sinn für diese Indexengruppe verwendet.",
+   "infer_s": 0.1829,
+   "audio_s": 9.84
+  },
+  {
+   "id": "b4_12",
+   "text": "Die meisten modernen Forschungsteloskope sind gewaltige Einrichtungen in entweder Gebieten mit günstigen atmosphärischen Bedingungen.",
+   "infer_s": 0.1358,
+   "audio_s": 7.68
+  },
+  {
+   "id": "b4_13",
+   "text": "Er war nicht dafür in der Lage, die benötigte Medikamente einzunehmen, um seinen Schmerz zu überwinden, da sie dann Comewells nicht verboten sind.",
+   "infer_s": 0.1434,
+   "audio_s": 8.04
+  },
+  {
+   "id": "b4_14",
+   "text": "Das Wort «Zivilisation» kommt vom lateinischen Zivilis, welches Zivil bedeutet, und mit dem lateinischen Zivilis, welches Bürger bedeutet und Zivilkraft, welches Stadt- oder Stadtstaat bedeutet, und das auch irgendwie die Größe einer Gesellschaft definiert.",
+   "infer_s": 0.2479,
+   "audio_s": 13.92
+  },
+  {
+   "id": "b4_15",
+   "text": "Adir ist sie auf der Insel Upolo liegende Hauptstadt von Samoa und weit seine Einwohnerzeiten, nach unter 40000 auf.",
+   "infer_s": 0.1874,
+   "audio_s": 11.1
+  },
+  {
+   "id": "b4_16",
+   "text": "Allerdings hängen die Spiele im Westen aufgrund der langsamen Kommunikationskanalismus in 20 bis 30 Jahren hinterher.",
+   "infer_s": 0.131,
+   "audio_s": 7.2
+  },
+  {
+   "id": "b4_17",
+   "text": "Der Architekt 120 km läufige Halbende. Die Größe ist in Deutschland Siedlung Villalach Experia.",
+   "infer_s": 0.1423,
+   "audio_s": 8.58
+  },
+  {
+   "id": "b4_18",
+   "text": "Unwetter ist der Sammelbegriff für jedes gefährliche Wetter für eine Phänomene mit dem Potenzial, Schweden, schwere soziale Störung oder den Verlust von Menschenleben zu verursachen.",
+   "infer_s": 0.1758,
+   "audio_s": 9.36
+  },
+  {
+   "id": "b4_19",
+   "text": "Je geringer die Anspannung ist, desto positiver ist die vorhandene Lebenskraft. Jeder Mensch hat das Potenzial, absolute Ruhe und für Segner zu finden.",
+   "infer_s": 0.2187,
+   "audio_s": 13.32
+  },
+  {
+   "id": "b4_20",
+   "text": "Die waren im Klima des mittleren Ostens kamen heute keine so große Bedeutung zu.",
+   "infer_s": 0.1528,
+   "audio_s": 10.62
+  },
+  {
+   "id": "leo_01",
+   "text": "Wir müssen den Poolrequest noch vor dem Sprint Revie mergen, sobald die CI-CD-Pipeline auf Staging grün ist.",
+   "infer_s": 0.1193,
+   "audio_s": 6.17
+  },
+  {
+   "id": "leo_02",
+   "text": "Für die IRAG-Evaluation testen wir zwei Embedding-Modelle im Kubernetes-Cluster, aber die Lösung muss komplett DSGVO-konform bleiben.",
+   "infer_s": 0.1568,
+   "audio_s": 9.07
+  },
+  {
+   "id": "leo_03",
+   "text": "Im nächsten Release ziehen wir das Feature-Flag hoch und schauen im Monitoring, ob die Latenz bei Spitzenlast stabil bleibt.",
+   "infer_s": 0.1397,
+   "audio_s": 7.11
+  },
+  {
+   "id": "leo_04",
+   "text": "Die Rechnung über 14350,80 € für Ticket 48291 geht dann die Postleitzahl 91052 in Erlangen.",
+   "infer_s": 0.1963,
+   "audio_s": 10.87
+  },
+  {
+   "id": "leo_05",
+   "text": "Am 3. Januar 2027 um 8:45 Uhr spielen wir Version 3.14.2 ein. Das Ziel sind 99,95% Verfügbarkeit.",
+   "infer_s": 0.1967,
+   "audio_s": 11.96
+  },
+  {
+   "id": "leo_06",
+   "text": "Hey, kurzes Update: Das Developed Deployment lief eben durch, aber beim Login hängt noch ein Timeout. Ich schaue mir gleich die Logs an.",
+   "infer_s": 0.1464,
+   "audio_s": 8.11
+  },
+  {
+   "id": "leo_01_tel",
+   "text": "Wir müssen den Prozess noch vor dem Stream sagen, sobald die CICD-Zeit seiner Stage hin ist.",
+   "infer_s": 0.1153,
+   "audio_s": 6.17
+  },
+  {
+   "id": "leo_02_tel",
+   "text": "Für die IRAD-Evaluation testen wir zwei Entwege-Modelle in Kubanie des Klasse, aber die Lösung muss komplett durch die VU-konform bleiben.",
+   "infer_s": 0.1612,
+   "audio_s": 9.07
+  },
+  {
+   "id": "leo_03_tel",
+   "text": "Nicht nur Lease ziehen wir das Feature Flag hoch und schauen im Monitoring, ob die Latenz bei Spitzenlast standiert wird.",
+   "infer_s": 0.1287,
+   "audio_s": 7.11
+  },
+  {
+   "id": "leo_04_tel",
+   "text": "Die Rechnung über 14350 € nach System für Ticket 4891 geht dann die Postleitzahl 912 nochmal.",
+   "infer_s": 0.1816,
+   "audio_s": 10.87
+  },
+  {
+   "id": "leo_05_tel",
+   "text": "Am 3. Januar 2027 um 1840 spielen wir Version 3.14.21. Das hier sind 99,95% verfügbar.",
+   "infer_s": 0.1988,
+   "audio_s": 11.96
+  },
+  {
+   "id": "leo_06_tel",
+   "text": "Aber beim Überblick haben wir schon Heimat. Ich schaue mir gleich direkt an.",
+   "infer_s": 0.1436,
+   "audio_s": 8.11
+  }
+ ]
+}

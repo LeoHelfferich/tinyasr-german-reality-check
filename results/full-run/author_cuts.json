@@ -1,0 +1,50 @@
+[
+ {
+  "id": "leo_01",
+  "speech_start": 1.64,
+  "speech_end": 7.31,
+  "cut_start": 1.39,
+  "cut_end": 7.56,
+  "dur": 6.17
+ },
+ {
+  "id": "leo_02",
+  "speech_start": 9.52,
+  "speech_end": 18.09,
+  "cut_start": 9.27,
+  "cut_end": 18.34,
+  "dur": 9.07
+ },
+ {
+  "id": "leo_03",
+  "speech_start": 21.36,
+  "speech_end": 27.97,
+  "cut_start": 21.11,
+  "cut_end": 28.22,
+  "dur": 7.11
+ },
+ {
+  "id": "leo_04",
+  "speech_start": 31.17,
+  "speech_end": 41.54,
+  "cut_start": 30.92,
+  "cut_end": 41.79,
+  "dur": 10.87
+ },
+ {
+  "id": "leo_05",
+  "speech_start": 44.78,
+  "speech_end": 56.24,
+  "cut_start": 44.53,
+  "cut_end": 56.49,
+  "dur": 11.96
+ },
+ {
+  "id": "leo_06",
+  "speech_start": 59.41,
+  "speech_end": 67.02,
+  "cut_start": 59.16,
+  "cut_end": 67.27,
+  "dur": 8.11
+ }
+]

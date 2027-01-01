@@ -1,0 +1,18 @@
+[
+{"id":"b1_01","block":"1_hochdeutsch","source":"fleurs","fleurs_file":"3674688994161446525.wav","ref":"Der marokkanische Sultan baute die Stadt als Dar el Beida wieder auf und sie wurde von spanischen Händlern, die dort Handelsstützpunkte einrichteten, Casablanca genannt."},
+{"id":"b1_02","block":"1_hochdeutsch","source":"fleurs","fleurs_file":"17911185814913155585.wav","ref":"Zunächst einmal tragen die meisten Reiter Reitstiefel mit einem Absatz und einer glatten, recht schmalen Sohle."},
+{"id":"b1_03","block":"1_hochdeutsch","source":"fleurs","fleurs_file":"2746386222531531987.wav","ref":"Ihre disziplinierte Abwehr, Ballkontrolle und exzellentes Teamwork zeichneten sie aus und machten klar, dass dies das Team war, das man besiegen musste."},
+{"id":"b1_04","block":"1_hochdeutsch","source":"fleurs","fleurs_file":"11483238450854783006.wav","ref":"Verkehrsfluss ist die Untersuchung der Bewegung einzelner Fahrer und Fahrzeuge zwischen zwei Punkten und der Interaktionen, die zwischen beiden stattfinden."},
+{"id":"b2_01","block":"2_denglisch","source":"edge-tts","voice":"de-DE-ChristophNeural","ref":"Wir mergen den Pull Request, sobald die CI/CD-Pipeline grün ist."},
+{"id":"b2_02","block":"2_denglisch","source":"edge-tts","voice":"de-DE-TanjaNeural","ref":"Der Kubernetes-Cluster im Staging-Deployment braucht noch ein Update."},
+{"id":"b2_03","block":"2_denglisch","source":"edge-tts","voice":"de-DE-ChristophNeural","ref":"Nach der RAG-Evaluation besprechen wir die Ergebnisse im Sprint-Review."},
+{"id":"b2_04","block":"2_denglisch","source":"edge-tts","voice":"de-DE-TanjaNeural","ref":"Die neue Lösung muss DSGVO-konform sein, bevor wir sie bei Kunden ausrollen."},
+{"id":"b3_01","block":"3_zahlen","source":"edge-tts","voice":"de-DE-TanjaNeural","ref":"Die Rechnung beträgt 14.350,80 Euro und ist bis zum Monatsende fällig."},
+{"id":"b3_02","block":"3_zahlen","source":"edge-tts","voice":"de-DE-ChristophNeural","ref":"Der Termin ist am 3. Januar 2027 um 08:45 Uhr."},
+{"id":"b3_03","block":"3_zahlen","source":"edge-tts","voice":"de-DE-TanjaNeural","ref":"Bitte installieren Sie Version 3.14.2, die Verfügbarkeit liegt bei 99,95 Prozent."},
+{"id":"b3_04","block":"3_zahlen","source":"edge-tts","voice":"de-DE-ChristophNeural","ref":"Das Ticket 48291 geht an die Postleitzahl 91052 in Erlangen."},
+{"id":"b4_01","block":"4_telefon","source":"fleurs+ffmpeg","fleurs_file":"1541478847822588926.wav","ref":"Er griff auch alles an, was ins Wasser kam; selbst ein großer Dinosaurier wie der T. Rex war ihm nicht gewachsen."},
+{"id":"b4_02","block":"4_telefon","source":"fleurs+ffmpeg","fleurs_file":"2479748272693363305.wav","ref":"Seit der Gründung von Asunción 1537 ist es Paraguay gelungen, viel von seinem indigenen Charakter und seiner Identität zu bewahren."},
+{"id":"b4_03","block":"4_telefon","source":"fleurs+ffmpeg","fleurs_file":"9129351144911502122.wav","ref":"Während des von der Mau-Bewegung organisierten Unabhängigkeitskampfes führte eine friedliche Versammlung in der Stadt zur Tötung des obersten Häuptlings Tupua Tamasese Lealofi III."},
+{"id":"b4_04","block":"4_telefon","source":"fleurs+ffmpeg","fleurs_file":"829120786432280030.wav","ref":"Die zwei Verbindungen reagieren miteinander und formen Kristalle, die laut Forschern der Hochschule die Nierentätigkeit behindern können."}
+]

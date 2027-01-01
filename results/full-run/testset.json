@@ -1,0 +1,710 @@
+[
+ {
+  "id": "b1_01",
+  "block": "1_hochdeutsch",
+  "source": "fleurs",
+  "fleurs_file": "18159029692349071985.wav",
+  "fleurs_sid": "1731",
+  "gender": "MALE",
+  "dur": 7.26,
+  "ref": "Für die Archipele und Seen brauchen Sie nicht unbedingt eine Yacht."
+ },
+ {
+  "id": "b1_02",
+  "block": "1_hochdeutsch",
+  "source": "fleurs",
+  "fleurs_file": "239117151326285013.wav",
+  "fleurs_sid": "1786",
+  "gender": "MALE",
+  "dur": 10.56,
+  "ref": "Die Zusammensetzung dieser Kristalle entspricht der Zusammensetzung, die im Urin betroffener Haustiere gefunden wurde, wenn man sie mittels Infrarotspektroskopie (FTIR) vergleicht."
+ },
+ {
+  "id": "b1_03",
+  "block": "1_hochdeutsch",
+  "source": "fleurs",
+  "fleurs_file": "3948178446194270373.wav",
+  "fleurs_sid": "2006",
+  "gender": "MALE",
+  "dur": 10.8,
+  "ref": "Elemente wie Calcium und Kalium werden als Metalle angesehen. Natürlich gibt es auch andere Metalle wie Silber und Gold."
+ },
+ {
+  "id": "b1_04",
+  "block": "1_hochdeutsch",
+  "source": "fleurs",
+  "fleurs_file": "2898985736467661787.wav",
+  "fleurs_sid": "1930",
+  "gender": "MALE",
+  "dur": 6.84,
+  "ref": "Sechs Geiseln, darunter die Kinder und Ältere, wurden, wie auch die philippinischen Fotografen, frühzeitig freigelassen."
+ },
+ {
+  "id": "b1_05",
+  "block": "1_hochdeutsch",
+  "source": "fleurs",
+  "fleurs_file": "18231871119822132875.wav",
+  "fleurs_sid": "1948",
+  "gender": "MALE",
+  "dur": 13.86,
+  "ref": "Die Zeit der drei Königreiche war eine der blutigsten Epochen in der Geschichte des alten China. Tausende von Menschen starben im Kampf um den höchsten Thron im großen Palast von Xi'an."
+ },
+ {
+  "id": "b1_06",
+  "block": "1_hochdeutsch",
+  "source": "fleurs",
+  "fleurs_file": "7449746496897667416.wav",
+  "fleurs_sid": "1897",
+  "gender": "MALE",
+  "dur": 10.44,
+  "ref": "Im Norden ist die Region von der Sahelzone begrenzt und im Süden und Westen vom Atlantischen Ozean."
+ },
+ {
+  "id": "b1_07",
+  "block": "1_hochdeutsch",
+  "source": "fleurs",
+  "fleurs_file": "13479793818214167268.wav",
+  "fleurs_sid": "1702",
+  "gender": "MALE",
+  "dur": 8.1,
+  "ref": "Nach nur zwei Wochen hatten die Amerikaner und die französischen Befreiungstruppen den Süden Frankreichs befreit und wandten sich Richtung Deutschland."
+ },
+ {
+  "id": "b1_08",
+  "block": "1_hochdeutsch",
+  "source": "fleurs",
+  "fleurs_file": "7487902911569757164.wav",
+  "fleurs_sid": "1914",
+  "gender": "MALE",
+  "dur": 9.72,
+  "ref": "Forschungen im zwanzigsten Jahrhundert haben gezeigt, dass es zwei Pools genetischer Variationen gibt: versteckt und exprimiert."
+ },
+ {
+  "id": "b1_09",
+  "block": "1_hochdeutsch",
+  "source": "fleurs",
+  "fleurs_file": "184543636572594763.wav",
+  "fleurs_sid": "1952",
+  "gender": "MALE",
+  "dur": 6.48,
+  "ref": "Wer in hohen Breiten oder über Gebirgspässe fahren will, sollte mit Schnee, Eis und Temperaturen unter dem Gefrierpunkt rechnen."
+ },
+ {
+  "id": "b1_10",
+  "block": "1_hochdeutsch",
+  "source": "fleurs",
+  "fleurs_file": "6848297243872249634.wav",
+  "fleurs_sid": "1692",
+  "gender": "MALE",
+  "dur": 6.36,
+  "ref": "Der Nuklearbehörde von Japan zufolge wurden radioaktives Cäsium und Jod im Atomkraftwerk festgestellt."
+ },
+ {
+  "id": "b1_11",
+  "block": "1_hochdeutsch",
+  "source": "fleurs",
+  "fleurs_file": "16308051008387469731.wav",
+  "fleurs_sid": "1928",
+  "gender": "MALE",
+  "dur": 11.52,
+  "ref": "Bis 1976 wurden dreißig Prozent von Machu Picchu restauriert, und die Restaurierungsarbeiten dauern bis heute an."
+ },
+ {
+  "id": "b1_12",
+  "block": "1_hochdeutsch",
+  "source": "fleurs",
+  "fleurs_file": "7107075392032458299.wav",
+  "fleurs_sid": "1746",
+  "gender": "MALE",
+  "dur": 6.36,
+  "ref": "Pflanzen produzieren ihre Nahrung über die Sonne durch Photosynthese. Außerdem spenden sie Schatten."
+ },
+ {
+  "id": "b1_13",
+  "block": "1_hochdeutsch",
+  "source": "fleurs",
+  "fleurs_file": "12041023072861500629.wav",
+  "fleurs_sid": "1865",
+  "gender": "MALE",
+  "dur": 12.48,
+  "ref": "Die Kreuzfahrten nach Sankt Petersburg bieten auch Zeit für einen Aufenthalt in der Stadt. Kreuzfahrtpassagiere sind von der Visumpflicht befreit (siehe Bedingungen)."
+ },
+ {
+  "id": "b1_14",
+  "block": "1_hochdeutsch",
+  "source": "fleurs",
+  "fleurs_file": "14996476656149482093.wav",
+  "fleurs_sid": "1944",
+  "gender": "MALE",
+  "dur": 12.18,
+  "ref": "Es gibt Familienstrände, die manchmal überlaufen sind, mit einer schönen Einkaufspromenade entlang der Küste. Das Schwimmen ist hier sicher."
+ },
+ {
+  "id": "b1_15",
+  "block": "1_hochdeutsch",
+  "source": "fleurs",
+  "fleurs_file": "5102648439266552471.wav",
+  "fleurs_sid": "1745",
+  "gender": "MALE",
+  "dur": 12.96,
+  "ref": "\"Pflanzen sehen in ihrer natürlichen Umgebung am besten aus, widerstehen Sie also der Versuchung, auch \"\"nur ein\"\" Exemplar zu entfernen.\""
+ },
+ {
+  "id": "b1_16",
+  "block": "1_hochdeutsch",
+  "source": "fleurs",
+  "fleurs_file": "12192829698375546862.wav",
+  "fleurs_sid": "1772",
+  "gender": "MALE",
+  "dur": 12.84,
+  "ref": "Es ist also möglich, dass der Vermerk einfach als Kennzeichnung hinzugefügt wurde."
+ },
+ {
+  "id": "b1_17",
+  "block": "1_hochdeutsch",
+  "source": "fleurs",
+  "fleurs_file": "8157813197855128219.wav",
+  "fleurs_sid": "1877",
+  "gender": "MALE",
+  "dur": 12.42,
+  "ref": "Die derzeitige Senatorin und argentinische First Lady Cristina Fernandez de Kirchner gab gestern Abend in La Plata, einer Stadt 50 Kilometer von Buenos Aires entfernt, ihre Präsidentschaftskandidatur bekannt."
+ },
+ {
+  "id": "b1_18",
+  "block": "1_hochdeutsch",
+  "source": "fleurs",
+  "fleurs_file": "3812261423674718843.wav",
+  "fleurs_sid": "1724",
+  "gender": "MALE",
+  "dur": 7.44,
+  "ref": "Sein Ruhm als Epizentrum des Luxus begann ungefähr um 400 n. Chr. und dauerte bis ungefähr 1100 n. Chr. an."
+ },
+ {
+  "id": "b1_19",
+  "block": "1_hochdeutsch",
+  "source": "fleurs",
+  "fleurs_file": "2942910724580632864.wav",
+  "fleurs_sid": "1844",
+  "gender": "MALE",
+  "dur": 7.26,
+  "ref": "Die Oberfläche des Mondes besteht aus Gestein und Staub. Die äußere Schicht des Mondes wird als Kruste bezeichnet."
+ },
+ {
+  "id": "b1_20",
+  "block": "1_hochdeutsch",
+  "source": "fleurs",
+  "fleurs_file": "7942228831847452398.wav",
+  "fleurs_sid": "1673",
+  "gender": "MALE",
+  "dur": 8.88,
+  "ref": "Während der Revolutionskämpfe formten die 13 Bundesstaaten auf Basis des Bundesvertrages zuerst eine schwache Zentralregierung, die nur aus dem Kongress bestand."
+ },
+ {
+  "id": "b2_01",
+  "block": "2_denglisch",
+  "source": "edge-tts",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Wir mergen den Pull Request, sobald die CI/CD-Pipeline grün ist.",
+  "dur": 5.21
+ },
+ {
+  "id": "b2_02",
+  "block": "2_denglisch",
+  "source": "edge-tts",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Der Kubernetes-Cluster im Staging-Deployment braucht noch ein Update.",
+  "dur": 5.09
+ },
+ {
+  "id": "b2_03",
+  "block": "2_denglisch",
+  "source": "edge-tts",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Nach der RAG-Evaluation besprechen wir die Ergebnisse im Sprint-Review.",
+  "dur": 4.99
+ },
+ {
+  "id": "b2_04",
+  "block": "2_denglisch",
+  "source": "edge-tts",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Die neue Lösung muss DSGVO-konform sein, bevor wir sie bei Kunden ausrollen.",
+  "dur": 6.5
+ },
+ {
+  "id": "b2_05",
+  "block": "2_denglisch",
+  "source": "edge-tts",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Kannst du bitte den Hotfix auf den Release-Branch cherry-picken und danach das Deployment anstoßen?",
+  "dur": 6.36
+ },
+ {
+  "id": "b2_06",
+  "block": "2_denglisch",
+  "source": "edge-tts",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Im Daily Stand-up hat das Team beschlossen, das Feature-Flag für das neue Onboarding zu aktivieren.",
+  "dur": 7.1
+ },
+ {
+  "id": "b2_07",
+  "block": "2_denglisch",
+  "source": "edge-tts",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Unser Tech-Lead möchte, dass wir vor dem Go-live noch ein Load-Testing im Backend durchführen.",
+  "dur": 5.69
+ },
+ {
+  "id": "b2_08",
+  "block": "2_denglisch",
+  "source": "edge-tts",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Die API liefert einen Timeout, weil der Load Balancer die Requests nicht richtig verteilt.",
+  "dur": 7.08
+ },
+ {
+  "id": "b2_09",
+  "block": "2_denglisch",
+  "source": "edge-tts",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Wir sollten das Legacy-System refactoren, bevor wir die Microservices in die Cloud migrieren.",
+  "dur": 6.22
+ },
+ {
+  "id": "b2_10",
+  "block": "2_denglisch",
+  "source": "edge-tts",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Bitte schick mir die Slides für das Kick-off-Meeting, ich gebe dir danach Feedback zum Pitch.",
+  "dur": 6.29
+ },
+ {
+  "id": "b2_11",
+  "block": "2_denglisch",
+  "source": "edge-tts",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Das Monitoring zeigt, dass die Latenz nach dem Rollback wieder im grünen Bereich ist.",
+  "dur": 5.59
+ },
+ {
+  "id": "b2_12",
+  "block": "2_denglisch",
+  "source": "edge-tts",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Für das Frontend nutzen wir ein Framework mit Server-Side-Rendering und einem CDN für die Assets.",
+  "dur": 7.03
+ },
+ {
+  "id": "b2_13",
+  "block": "2_denglisch",
+  "source": "edge-tts",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Der Product Owner priorisiert die User Stories im Backlog, damit der Sprint-Scope realistisch bleibt.",
+  "dur": 6.38
+ },
+ {
+  "id": "b2_14",
+  "block": "2_denglisch",
+  "source": "edge-tts",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Nach dem Security-Audit müssen wir die Credentials rotieren und die Logs im SIEM prüfen.",
+  "dur": 6.19
+ },
+ {
+  "id": "b3_01",
+  "block": "3_zahlen",
+  "source": "edge-tts",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Die Rechnung beträgt 14.350,80 Euro und ist bis zum Monatsende fällig.",
+  "dur": 7.06
+ },
+ {
+  "id": "b3_02",
+  "block": "3_zahlen",
+  "source": "edge-tts",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Der Termin ist am 3. Januar 2027 um 08:45 Uhr.",
+  "dur": 7.03
+ },
+ {
+  "id": "b3_03",
+  "block": "3_zahlen",
+  "source": "edge-tts",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Bitte installieren Sie Version 3.14.2, die Verfügbarkeit liegt bei 99,95 Prozent.",
+  "dur": 8.04
+ },
+ {
+  "id": "b3_04",
+  "block": "3_zahlen",
+  "source": "edge-tts",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Das Ticket 48291 geht an die Postleitzahl 91052 in Erlangen.",
+  "dur": 9.55
+ },
+ {
+  "id": "b3_05",
+  "block": "3_zahlen",
+  "source": "edge-tts",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Der Umsatz ist im dritten Quartal um 12,4 Prozent auf 2,8 Millionen Euro gestiegen.",
+  "dur": 6.77
+ },
+ {
+  "id": "b3_06",
+  "block": "3_zahlen",
+  "source": "edge-tts",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Die Lieferung mit der Bestellnummer 739204 kostet 89,99 Euro inklusive Mehrwertsteuer.",
+  "dur": 11.45
+ },
+ {
+  "id": "b3_07",
+  "block": "3_zahlen",
+  "source": "edge-tts",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Am 17. März 2026 findet das Meeting zwischen 14:30 und 16:00 Uhr statt.",
+  "dur": 7.44
+ },
+ {
+  "id": "b3_08",
+  "block": "3_zahlen",
+  "source": "edge-tts",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Das Paket geht an die Hauptstraße 27 in 80331 München.",
+  "dur": 7.25
+ },
+ {
+  "id": "b3_09",
+  "block": "3_zahlen",
+  "source": "edge-tts",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Wir erwarten 1.250 Teilnehmer und eine Auslastung von 87 Prozent.",
+  "dur": 6.86
+ },
+ {
+  "id": "b3_10",
+  "block": "3_zahlen",
+  "source": "edge-tts",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Der Vertrag läuft bis zum 31. Dezember 2026 und kostet 4.990 Euro im Jahr.",
+  "dur": 9.43
+ },
+ {
+  "id": "b3_11",
+  "block": "3_zahlen",
+  "source": "edge-tts",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Bitte überweisen Sie 326,45 Euro bis zum 9. April auf unser Konto.",
+  "dur": 7.49
+ },
+ {
+  "id": "b3_12",
+  "block": "3_zahlen",
+  "source": "edge-tts",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Das Update auf Version 11.8.0 senkt die Fehlerquote von 3,2 auf 0,7 Prozent.",
+  "dur": 8.35
+ },
+ {
+  "id": "b3_13",
+  "block": "3_zahlen",
+  "source": "edge-tts",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Ticket 10583 wurde um 19:05 Uhr geschlossen, die Bearbeitung dauerte 42 Minuten.",
+  "dur": 8.38
+ },
+ {
+  "id": "b3_14",
+  "block": "3_zahlen",
+  "source": "edge-tts",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Rufen Sie uns unter 09131 456789 an, unser Büro ist von 9 bis 17 Uhr geöffnet.",
+  "dur": 11.09
+ },
+ {
+  "id": "b4_01",
+  "block": "4_telefon",
+  "source": "fleurs+ffmpeg",
+  "fleurs_file": "9703954378187457337.wav",
+  "fleurs_sid": "1832",
+  "gender": "MALE",
+  "dur": 10.2,
+  "ref": "Zu den beliebten Sportarten gehören Fußball, Basketball, Volleyball, Wasserball, Fechten, Rugby, Radfahren, Eishockey, Rollhockey und Formel-1-Motorsport."
+ },
+ {
+  "id": "b4_02",
+  "block": "4_telefon",
+  "source": "fleurs+ffmpeg",
+  "fleurs_file": "1606320024735833375.wav",
+  "fleurs_sid": "2002",
+  "gender": "MALE",
+  "dur": 10.26,
+  "ref": "Dies wird Spielern ermöglichen Aktionen und Bewegungen in Videospielen zu steuern, indem sie das Gerät in der Luft bewegen."
+ },
+ {
+  "id": "b4_03",
+  "block": "4_telefon",
+  "source": "fleurs+ffmpeg",
+  "fleurs_file": "14772366518870892058.wav",
+  "fleurs_sid": "1713",
+  "gender": "MALE",
+  "dur": 10.2,
+  "ref": "Während Goma einigermaßen sicher ist, sollte jeder Aufenthalt außerhalb Gomas sorgfältig geplant werden, um den Stand der in der Provinz Nord-Kivu andauernden Kämpfe zu erfahren."
+ },
+ {
+  "id": "b4_04",
+  "block": "4_telefon",
+  "source": "fleurs+ffmpeg",
+  "fleurs_file": "3302798769392930530.wav",
+  "fleurs_sid": "1814",
+  "gender": "MALE",
+  "dur": 8.22,
+  "ref": "Wasserstoffionen sind Protonen, denen ihre Elektronen entzogen wurden (denn Wasserstoffatome bestehen aus einem Proton und einem Elektron)."
+ },
+ {
+  "id": "b4_05",
+  "block": "4_telefon",
+  "source": "fleurs+ffmpeg",
+  "fleurs_file": "10058299886985225661.wav",
+  "fleurs_sid": "1796",
+  "gender": "MALE",
+  "dur": 8.4,
+  "ref": "Dieses Sediment war nötig, um Sandbänke und Strände zu bilden, die als Lebensräume für Wildtiere dienten."
+ },
+ {
+  "id": "b4_06",
+  "block": "4_telefon",
+  "source": "fleurs+ffmpeg",
+  "fleurs_file": "4817240756500815815.wav",
+  "fleurs_sid": "1802",
+  "gender": "MALE",
+  "dur": 13.08,
+  "ref": "Das Internet verbindet sowohl Elemente der Massenkommunikation, als auch der zwischenmenschlichen Kommunikation."
+ },
+ {
+  "id": "b4_07",
+  "block": "4_telefon",
+  "source": "fleurs+ffmpeg",
+  "fleurs_file": "11842575003338313546.wav",
+  "fleurs_sid": "2008",
+  "gender": "MALE",
+  "dur": 11.88,
+  "ref": "Weitere Themen auf der Tagesordnung in Bali sind die Rettung der noch verbliebenen Wälder der Welt und die gemeinsame Nutzung von Technologien, die den Entwicklungsländern helfen sollen, auf weniger umweltschädliche Weise zu wachsen."
+ },
+ {
+  "id": "b4_08",
+  "block": "4_telefon",
+  "source": "fleurs+ffmpeg",
+  "fleurs_file": "4099911901963505193.wav",
+  "fleurs_sid": "1883",
+  "gender": "MALE",
+  "dur": 10.86,
+  "ref": "Die Durchfahrtshöhe unter der Brücke beträgt 15 Meter. Die Bauarbeiten wurden im August 2011 abgeschlossen, die Freigabe für den Verkehr erfolgte jedoch erst im März 2017."
+ },
+ {
+  "id": "b4_09",
+  "block": "4_telefon",
+  "source": "fleurs+ffmpeg",
+  "fleurs_file": "17006403386690106730.wav",
+  "fleurs_sid": "1841",
+  "gender": "MALE",
+  "dur": 10.5,
+  "ref": "Man sieht nichts außer dem darüber liegenden, klaren, wunderschönen Himmel und den zahlreichen umliegenden Bergen. Vom Innern der Höhle aus ist sehr wenig von dieser Welt zu sehen oder zu hören."
+ },
+ {
+  "id": "b4_10",
+  "block": "4_telefon",
+  "source": "fleurs+ffmpeg",
+  "fleurs_file": "9621556642219607039.wav",
+  "fleurs_sid": "1916",
+  "gender": "MALE",
+  "dur": 9.06,
+  "ref": "Viele deutsche Backwaren beinhalten außerdem Mandeln, Haselnüsse oder andere Nüsse. Beliebte Kuchen passen häufig besonders gut zu einer Tasse starken Kaffees."
+ },
+ {
+  "id": "b4_11",
+  "block": "4_telefon",
+  "source": "fleurs+ffmpeg",
+  "fleurs_file": "17747862424303946844.wav",
+  "fleurs_sid": "1949",
+  "gender": "MALE",
+  "dur": 9.84,
+  "ref": "Der Begriff „Wanze“ wird von Entomologen in einem formalen Sinn für diese Insektengruppe verwendet."
+ },
+ {
+  "id": "b4_12",
+  "block": "4_telefon",
+  "source": "fleurs+ffmpeg",
+  "fleurs_file": "1051177360594616241.wav",
+  "fleurs_sid": "1890",
+  "gender": "MALE",
+  "dur": 7.68,
+  "ref": "Die meisten modernen Forschungsteleskope sind gewaltige Einrichtungen in entlegenen Gebieten mit günstigen atmosphärischen Bedingungen."
+ },
+ {
+  "id": "b4_13",
+  "block": "4_telefon",
+  "source": "fleurs+ffmpeg",
+  "fleurs_file": "3721203246244038506.wav",
+  "fleurs_sid": "1697",
+  "gender": "MALE",
+  "dur": 8.04,
+  "ref": "Er war nicht dazu in der Lage, die benötigten Medikamente einzunehmen, um seinen Schmerz zu überwinden, da sie bei den Commonwealth Games verboten sind."
+ },
+ {
+  "id": "b4_14",
+  "block": "4_telefon",
+  "source": "fleurs+ffmpeg",
+  "fleurs_file": "10550358236047036338.wav",
+  "fleurs_sid": "1983",
+  "gender": "MALE",
+  "dur": 13.92,
+  "ref": "Das Wort Zivilisation kommt vom lateinischen civilis, welches zivil bedeutet, verwandt mit dem lateinischen civis, welches Bürger bedeutet, und civitas, welches Stadt oder Stadtstaat bedeutet und das auch irgendwie die Größe einer Gesellschaft definiert."
+ },
+ {
+  "id": "b4_15",
+  "block": "4_telefon",
+  "source": "fleurs+ffmpeg",
+  "fleurs_file": "8541622485160879804.wav",
+  "fleurs_sid": "1684",
+  "gender": "MALE",
+  "dur": 11.1,
+  "ref": "Apia ist die auf der Insel Upolu liegende Hauptstadt von Samoa und weist eine Einwohnerzahl von knapp unter 40.000 auf."
+ },
+ {
+  "id": "b4_16",
+  "block": "4_telefon",
+  "source": "fleurs+ffmpeg",
+  "fleurs_file": "8780141329268359157.wav",
+  "fleurs_sid": "1904",
+  "gender": "MALE",
+  "dur": 7.2,
+  "ref": "Allerdings hängen die Stile im Westen aufgrund der langsamen Kommunikationskanäle 25 bis 30 Jahre hinterher."
+ },
+ {
+  "id": "b4_17",
+  "block": "4_telefon",
+  "source": "fleurs+ffmpeg",
+  "fleurs_file": "12158105387710574116.wav",
+  "fleurs_sid": "1758",
+  "gender": "MALE",
+  "dur": 8.58,
+  "ref": "Der Archipel liegt 120 km nördlich der Halbinsel. Die größte ist King George Island mit der Siedlung Villa Las Estrellas."
+ },
+ {
+  "id": "b4_18",
+  "block": "4_telefon",
+  "source": "fleurs+ffmpeg",
+  "fleurs_file": "15616316033828277540.wav",
+  "fleurs_sid": "1719",
+  "gender": "MALE",
+  "dur": 9.36,
+  "ref": "Unwetter ist der Sammelbegriff für jedes gefährliche Wetterphänomen mit dem Potenzial, Schäden, schwere soziale Störungen oder den Verlust von Menschenleben zu verursachen."
+ },
+ {
+  "id": "b4_19",
+  "block": "4_telefon",
+  "source": "fleurs+ffmpeg",
+  "fleurs_file": "9405132888018435596.wav",
+  "fleurs_sid": "1943",
+  "gender": "MALE",
+  "dur": 13.32,
+  "ref": "Je geringer die Anspannung ist, desto positiver ist die vorhandene Lebenskraft. Jeder Mensch hat das Potenzial, absolute Ruhe und Zufriedenheit zu finden."
+ },
+ {
+  "id": "b4_20",
+  "block": "4_telefon",
+  "source": "fleurs+ffmpeg",
+  "fleurs_file": "12058857074198713343.wav",
+  "fleurs_sid": "1871",
+  "gender": "MALE",
+  "dur": 10.62,
+  "ref": "Im warmen Klima des Mittleren Ostens kamen Häusern keine so große bedeutung zu."
+ },
+ {
+  "id": "leo_01",
+  "block": "5_leo_sauber",
+  "source": "leo-sprachmemo",
+  "ref": "Wir müssen den Pull Request noch vor dem Sprint-Review mergen, sobald die CI/CD-Pipeline auf Staging grün ist.",
+  "dur": 6.17
+ },
+ {
+  "id": "leo_02",
+  "block": "5_leo_sauber",
+  "source": "leo-sprachmemo",
+  "ref": "Für die RAG-Evaluation testen wir zwei Embedding-Modelle im Kubernetes-Cluster, aber die Lösung muss komplett DSGVO-konform bleiben.",
+  "dur": 9.07
+ },
+ {
+  "id": "leo_03",
+  "block": "5_leo_sauber",
+  "source": "leo-sprachmemo",
+  "ref": "Im nächsten Release ziehen wir das Feature-Flag hoch und schauen im Monitoring, ob die Latenz bei Spitzenlast stabil bleibt.",
+  "dur": 7.11
+ },
+ {
+  "id": "leo_04",
+  "block": "5_leo_sauber",
+  "source": "leo-sprachmemo",
+  "ref": "Die Rechnung über 14.350,80 Euro für Ticket 48291 geht an die Postleitzahl 91052 in Erlangen.",
+  "dur": 10.87
+ },
+ {
+  "id": "leo_05",
+  "block": "5_leo_sauber",
+  "source": "leo-sprachmemo",
+  "ref": "Am 3. Januar 2027 um 08:45 Uhr spielen wir Version 3.14.2 ein, das Ziel sind 99,95 Prozent Verfügbarkeit.",
+  "dur": 11.96
+ },
+ {
+  "id": "leo_06",
+  "block": "5_leo_sauber",
+  "source": "leo-sprachmemo",
+  "ref": "Hey, kurzes Update: Das Develop Deployment lief eben durch, aber beim Login hängt noch ein Timeout, ich schaue mir gleich die Logs an.",
+  "dur": 8.11
+ },
+ {
+  "id": "leo_01_tel",
+  "block": "6_leo_telefon",
+  "source": "leo-sprachmemo+ffmpeg",
+  "ref": "Wir müssen den Pull Request noch vor dem Sprint-Review mergen, sobald die CI/CD-Pipeline auf Staging grün ist.",
+  "dur": 6.17
+ },
+ {
+  "id": "leo_02_tel",
+  "block": "6_leo_telefon",
+  "source": "leo-sprachmemo+ffmpeg",
+  "ref": "Für die RAG-Evaluation testen wir zwei Embedding-Modelle im Kubernetes-Cluster, aber die Lösung muss komplett DSGVO-konform bleiben.",
+  "dur": 9.07
+ },
+ {
+  "id": "leo_03_tel",
+  "block": "6_leo_telefon",
+  "source": "leo-sprachmemo+ffmpeg",
+  "ref": "Im nächsten Release ziehen wir das Feature-Flag hoch und schauen im Monitoring, ob die Latenz bei Spitzenlast stabil bleibt.",
+  "dur": 7.11
+ },
+ {
+  "id": "leo_04_tel",
+  "block": "6_leo_telefon",
+  "source": "leo-sprachmemo+ffmpeg",
+  "ref": "Die Rechnung über 14.350,80 Euro für Ticket 48291 geht an die Postleitzahl 91052 in Erlangen.",
+  "dur": 10.87
+ },
+ {
+  "id": "leo_05_tel",
+  "block": "6_leo_telefon",
+  "source": "leo-sprachmemo+ffmpeg",
+  "ref": "Am 3. Januar 2027 um 08:45 Uhr spielen wir Version 3.14.2 ein, das Ziel sind 99,95 Prozent Verfügbarkeit.",
+  "dur": 11.96
+ },
+ {
+  "id": "leo_06_tel",
+  "block": "6_leo_telefon",
+  "source": "leo-sprachmemo+ffmpeg",
+  "ref": "Hey, kurzes Update: Das Develop Deployment lief eben durch, aber beim Login hängt noch ein Timeout, ich schaue mir gleich die Logs an.",
+  "dur": 8.11
+ }
+]

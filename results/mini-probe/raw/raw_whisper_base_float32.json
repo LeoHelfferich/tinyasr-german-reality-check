@@ -1,0 +1,105 @@
+{
+ "model": "faster-whisper-base-float32",
+ "threads": 4,
+ "beam_size": 5,
+ "load_s": 0.3868335639999714,
+ "peak_rss_kb": 673984,
+ "items": [
+  {
+   "id": "b1_01",
+   "text": "Der marokkanische Sultan baut die Stadt als DLB da wieder auf und sie wurde von Spanischen Händeln die dort Handelstützpunkte einrichteten Casablanca genannt.",
+   "infer_s": 0.6977759449946461,
+   "audio_s": 8.58
+  },
+  {
+   "id": "b1_02",
+   "text": "Zunächst einmal tragen die meisten Reiter Reitstiefel mit einem Absatz und einer Glatte in rechts schmalen Solle.",
+   "infer_s": 0.5733030859992141,
+   "audio_s": 8.28
+  },
+  {
+   "id": "b1_03",
+   "text": "Ihre diskriminierte Abwehr, Ballkontrolle und exzellentes Teamburg zeichneten sie aus und machten klar, dass dies das Team war, das man besiegen musste.",
+   "infer_s": 0.5901881239988143,
+   "audio_s": 13.62
+  },
+  {
+   "id": "b1_04",
+   "text": "Verkehrsfluss ist die Untersuchung der Bewegung einzelner Fahrer und Fahrzeuge zwischen zwei Punkte und Interaktionen, die zwischen beiden Stadt finden.",
+   "infer_s": 0.608304376990418,
+   "audio_s": 11.58
+  },
+  {
+   "id": "b2_01",
+   "text": "Wir wünschen den Pull-Request, sobald die CD-Pipeline-Konist.",
+   "infer_s": 0.5577758220024407,
+   "audio_s": 5.208
+  },
+  {
+   "id": "b2_02",
+   "text": "Der Kubernetes-Cluster im Stegin Deplument braucht noch ein Update.",
+   "infer_s": 0.5213786739914212,
+   "audio_s": 5.088
+  },
+  {
+   "id": "b2_03",
+   "text": "Nach der ARG-Eballazion besprechen wir die Ergebnisse im Sprint-Review.",
+   "infer_s": 0.5321092319936724,
+   "audio_s": 4.992
+  },
+  {
+   "id": "b2_04",
+   "text": "Die neue Lösung muss DSG-Fo-Conform sein, bevor wir sie bei Kunden ausrollen.",
+   "infer_s": 0.5568875390017638,
+   "audio_s": 6.504
+  },
+  {
+   "id": "b3_01",
+   "text": "Die Rechnung beträgt 14.350 Euro und 80 Cent und ist bis zum Monatsende fällig.",
+   "infer_s": 0.5646117760043126,
+   "audio_s": 7.872
+  },
+  {
+   "id": "b3_02",
+   "text": "Der Termin ist am 3. Januar 2027 um 8 Uhr 45.",
+   "infer_s": 0.5265175899985479,
+   "audio_s": 6.12
+  },
+  {
+   "id": "b3_03",
+   "text": "Bitte installieren sie Version 3.14.2, die Verfügbarkeit liegt bei 99,95 Prozent.",
+   "infer_s": 0.554819602999487,
+   "audio_s": 9.36
+  },
+  {
+   "id": "b3_04",
+   "text": "Das Ticket 8.40.291 geht an die Postleizahlen 9.052 in Erlangen.",
+   "infer_s": 0.5281132469972363,
+   "audio_s": 8.136
+  },
+  {
+   "id": "b4_01",
+   "text": "Es wird auch alle Tage, was im Wasser kam, welches und woher im Jahr wieder hier ist, war in Luft zu basteln.",
+   "infer_s": 0.6201858419954078,
+   "audio_s": 11.16
+  },
+  {
+   "id": "b4_02",
+   "text": "Seit der Gründe von Affektion, ich sprich 100 kg und 30 kg Paraguay-Lung, viel von deinen individuellen Charaktionen und seiner Identität zu bewahren.",
+   "infer_s": 0.6309539700014284,
+   "audio_s": 9.96
+  },
+  {
+   "id": "b4_03",
+   "text": "Während des von der Maube-Wedung organisiert unabhängig sein kann, sich führt eine Streetishansammlung in der Stadt zu spüten, die hochheißen Häuschen, Kutur, Tamaise, Rialofi, der Dritte.",
+   "infer_s": 0.7432859399996232,
+   "audio_s": 11.58
+  },
+  {
+   "id": "b4_04",
+   "text": "Die Kratabindung reagieren mit an und an von der Kratabindung von der Kratabindung von der Kratabindung von der Kratabindung von der Kratabindung von der Kratabindung von der Kratabindung von der Kratabindung von der Kratabindung von der Kratabindung von der Kratabindung von der Kratabindung von der Kratabindung von der Kratabindung von der Kratabindung von der Kratabindung von der Kratabindung von der Kratabindung von der Kratabindung von der Kratabindung von der Kratabindung von der Kratabindung von der Kratabindung von der Kratabindung",
+   "infer_s": 1.3462009549984941,
+   "audio_s": 7.32
+  }
+ ]
+}

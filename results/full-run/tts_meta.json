@@ -1,0 +1,142 @@
+[
+ {
+  "id": "b2_01",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Wir mergen den Pull Request, sobald die CI/CD-Pipeline grün ist."
+ },
+ {
+  "id": "b2_02",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Der Kubernetes-Cluster im Staging-Deployment braucht noch ein Update."
+ },
+ {
+  "id": "b2_03",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Nach der RAG-Evaluation besprechen wir die Ergebnisse im Sprint-Review."
+ },
+ {
+  "id": "b2_04",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Die neue Lösung muss DSGVO-konform sein, bevor wir sie bei Kunden ausrollen."
+ },
+ {
+  "id": "b2_05",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Kannst du bitte den Hotfix auf den Release-Branch cherry-picken und danach das Deployment anstoßen?"
+ },
+ {
+  "id": "b2_06",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Im Daily Stand-up hat das Team beschlossen, das Feature-Flag für das neue Onboarding zu aktivieren."
+ },
+ {
+  "id": "b2_07",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Unser Tech-Lead möchte, dass wir vor dem Go-live noch ein Load-Testing im Backend durchführen."
+ },
+ {
+  "id": "b2_08",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Die API liefert einen Timeout, weil der Load Balancer die Requests nicht richtig verteilt."
+ },
+ {
+  "id": "b2_09",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Wir sollten das Legacy-System refactoren, bevor wir die Microservices in die Cloud migrieren."
+ },
+ {
+  "id": "b2_10",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Bitte schick mir die Slides für das Kick-off-Meeting, ich gebe dir danach Feedback zum Pitch."
+ },
+ {
+  "id": "b2_11",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Das Monitoring zeigt, dass die Latenz nach dem Rollback wieder im grünen Bereich ist."
+ },
+ {
+  "id": "b2_12",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Für das Frontend nutzen wir ein Framework mit Server-Side-Rendering und einem CDN für die Assets."
+ },
+ {
+  "id": "b2_13",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Der Product Owner priorisiert die User Stories im Backlog, damit der Sprint-Scope realistisch bleibt."
+ },
+ {
+  "id": "b2_14",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Nach dem Security-Audit müssen wir die Credentials rotieren und die Logs im SIEM prüfen."
+ },
+ {
+  "id": "b3_01",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Die Rechnung beträgt 14.350,80 Euro und ist bis zum Monatsende fällig."
+ },
+ {
+  "id": "b3_02",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Der Termin ist am 3. Januar 2027 um 08:45 Uhr."
+ },
+ {
+  "id": "b3_03",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Bitte installieren Sie Version 3.14.2, die Verfügbarkeit liegt bei 99,95 Prozent."
+ },
+ {
+  "id": "b3_04",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Das Ticket 48291 geht an die Postleitzahl 91052 in Erlangen."
+ },
+ {
+  "id": "b3_05",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Der Umsatz ist im dritten Quartal um 12,4 Prozent auf 2,8 Millionen Euro gestiegen."
+ },
+ {
+  "id": "b3_06",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Die Lieferung mit der Bestellnummer 739204 kostet 89,99 Euro inklusive Mehrwertsteuer."
+ },
+ {
+  "id": "b3_07",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Am 17. März 2026 findet das Meeting zwischen 14:30 und 16:00 Uhr statt."
+ },
+ {
+  "id": "b3_08",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Das Paket geht an die Hauptstraße 27 in 80331 München."
+ },
+ {
+  "id": "b3_09",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Wir erwarten 1.250 Teilnehmer und eine Auslastung von 87 Prozent."
+ },
+ {
+  "id": "b3_10",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Der Vertrag läuft bis zum 31. Dezember 2026 und kostet 4.990 Euro im Jahr."
+ },
+ {
+  "id": "b3_11",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Bitte überweisen Sie 326,45 Euro bis zum 9. April auf unser Konto."
+ },
+ {
+  "id": "b3_12",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Das Update auf Version 11.8.0 senkt die Fehlerquote von 3,2 auf 0,7 Prozent."
+ },
+ {
+  "id": "b3_13",
+  "voice": "de-DE-ChristophNeural",
+  "ref": "Ticket 10583 wurde um 19:05 Uhr geschlossen, die Bearbeitung dauerte 42 Minuten."
+ },
+ {
+  "id": "b3_14",
+  "voice": "de-DE-TanjaNeural",
+  "ref": "Rufen Sie uns unter 09131 456789 an, unser Büro ist von 9 bis 17 Uhr geöffnet."
+ }
+]

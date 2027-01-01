@@ -1,0 +1,132 @@
+{
+ "b4_01": {
+  "target_snr_db": 9.8,
+  "measured_snr_db": 9.81,
+  "dur_s": 10.2
+ },
+ "b4_02": {
+  "target_snr_db": 8.91,
+  "measured_snr_db": 8.92,
+  "dur_s": 10.26
+ },
+ "b4_03": {
+  "target_snr_db": 8.03,
+  "measured_snr_db": 8.03,
+  "dur_s": 10.2
+ },
+ "b4_04": {
+  "target_snr_db": 8.12,
+  "measured_snr_db": 8.11,
+  "dur_s": 8.22
+ },
+ "b4_05": {
+  "target_snr_db": 9.07,
+  "measured_snr_db": 9.07,
+  "dur_s": 8.4
+ },
+ "b4_06": {
+  "target_snr_db": 9.32,
+  "measured_snr_db": 9.32,
+  "dur_s": 13.08
+ },
+ "b4_07": {
+  "target_snr_db": 8.18,
+  "measured_snr_db": 8.22,
+  "dur_s": 11.88
+ },
+ "b4_08": {
+  "target_snr_db": 9.4,
+  "measured_snr_db": 9.41,
+  "dur_s": 10.86
+ },
+ "b4_09": {
+  "target_snr_db": 9.32,
+  "measured_snr_db": 9.3,
+  "dur_s": 10.5
+ },
+ "b4_10": {
+  "target_snr_db": 8.83,
+  "measured_snr_db": 8.83,
+  "dur_s": 9.06
+ },
+ "b4_11": {
+  "target_snr_db": 8.48,
+  "measured_snr_db": 8.48,
+  "dur_s": 9.84
+ },
+ "b4_12": {
+  "target_snr_db": 8.24,
+  "measured_snr_db": 8.25,
+  "dur_s": 7.68
+ },
+ "b4_13": {
+  "target_snr_db": 9.76,
+  "measured_snr_db": 9.78,
+  "dur_s": 8.04
+ },
+ "b4_14": {
+  "target_snr_db": 8.67,
+  "measured_snr_db": 8.67,
+  "dur_s": 13.92
+ },
+ "b4_15": {
+  "target_snr_db": 9.98,
+  "measured_snr_db": 9.98,
+  "dur_s": 11.1
+ },
+ "b4_16": {
+  "target_snr_db": 9.56,
+  "measured_snr_db": 9.54,
+  "dur_s": 7.2
+ },
+ "b4_17": {
+  "target_snr_db": 9.95,
+  "measured_snr_db": 9.93,
+  "dur_s": 8.58
+ },
+ "b4_18": {
+  "target_snr_db": 9.88,
+  "measured_snr_db": 9.89,
+  "dur_s": 9.36
+ },
+ "b4_19": {
+  "target_snr_db": 9.42,
+  "measured_snr_db": 9.41,
+  "dur_s": 13.32
+ },
+ "b4_20": {
+  "target_snr_db": 9.71,
+  "measured_snr_db": 9.69,
+  "dur_s": 10.62
+ },
+ "leo_01_tel": {
+  "target_snr_db": 8.94,
+  "measured_snr_db": 8.93,
+  "dur_s": 6.17
+ },
+ "leo_02_tel": {
+  "target_snr_db": 9.76,
+  "measured_snr_db": 9.77,
+  "dur_s": 9.07
+ },
+ "leo_03_tel": {
+  "target_snr_db": 9.8,
+  "measured_snr_db": 9.79,
+  "dur_s": 7.11
+ },
+ "leo_04_tel": {
+  "target_snr_db": 9.15,
+  "measured_snr_db": 9.12,
+  "dur_s": 10.87
+ },
+ "leo_05_tel": {
+  "target_snr_db": 9.23,
+  "measured_snr_db": 9.22,
+  "dur_s": 11.96
+ },
+ "leo_06_tel": {
+  "target_snr_db": 8.65,
+  "measured_snr_db": 8.67,
+  "dur_s": 8.11
+ }
+}
