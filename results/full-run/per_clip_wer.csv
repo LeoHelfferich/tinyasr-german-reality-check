@@ -1,0 +1,81 @@
+id,block,source,tinyasr_wer_numnorm_pct,tinyasr_wer_surface_pct,whisper_tiny_float32_wer_numnorm_pct,whisper_tiny_float32_wer_surface_pct,whisper_base_float32_wer_numnorm_pct,whisper_base_float32_wer_surface_pct,whisper_small_float32_wer_numnorm_pct,whisper_small_float32_wer_surface_pct,whisper_large-v3-turbo_float32_wer_numnorm_pct,whisper_large-v3-turbo_float32_wer_surface_pct
+b1_01,1_hochdeutsch,fleurs,9.1,9.1,36.4,36.4,27.3,27.3,9.1,9.1,0.0,0.0
+b1_02,1_hochdeutsch,fleurs,23.8,23.8,47.6,47.6,52.4,52.4,33.3,33.3,23.8,23.8
+b1_03,1_hochdeutsch,fleurs,0.0,0.0,21.1,21.1,15.8,15.8,5.3,5.3,5.3,5.3
+b1_04,1_hochdeutsch,fleurs,0.0,0.0,20.0,26.7,6.7,13.3,0.0,0.0,0.0,0.0
+b1_05,1_hochdeutsch,fleurs,6.2,6.2,18.8,18.8,34.4,34.4,0.0,0.0,6.2,6.2
+b1_06,1_hochdeutsch,fleurs,0.0,0.0,5.9,5.9,0.0,0.0,0.0,0.0,0.0,0.0
+b1_07,1_hochdeutsch,fleurs,10.0,10.0,30.0,30.0,20.0,20.0,10.0,10.0,5.0,5.0
+b1_08,1_hochdeutsch,fleurs,12.5,12.5,25.0,25.0,31.2,31.2,18.8,18.8,6.2,6.2
+b1_09,1_hochdeutsch,fleurs,5.3,5.3,15.8,15.8,5.3,5.3,5.3,5.3,0.0,0.0
+b1_10,1_hochdeutsch,fleurs,7.7,7.7,53.8,53.8,46.2,46.2,23.1,23.1,7.7,7.7
+b1_11,1_hochdeutsch,fleurs,6.2,12.5,6.2,12.5,6.2,12.5,6.2,12.5,0.0,6.2
+b1_12,1_hochdeutsch,fleurs,0.0,0.0,30.8,30.8,7.7,7.7,23.1,23.1,0.0,0.0
+b1_13,1_hochdeutsch,fleurs,9.1,9.1,27.3,27.3,18.2,18.2,9.1,9.1,9.1,9.1
+b1_14,1_hochdeutsch,fleurs,5.3,5.3,10.5,10.5,0.0,0.0,0.0,0.0,0.0,0.0
+b1_15,1_hochdeutsch,fleurs,5.0,5.0,40.0,40.0,20.0,20.0,10.0,10.0,0.0,0.0
+b1_16,1_hochdeutsch,fleurs,0.0,0.0,8.3,8.3,8.3,8.3,0.0,0.0,0.0,0.0
+b1_17,1_hochdeutsch,fleurs,17.9,17.9,57.1,57.1,53.6,53.6,21.4,21.4,7.1,7.1
+b1_18,1_hochdeutsch,fleurs,25.0,25.0,65.0,65.0,40.0,40.0,25.0,25.0,20.0,20.0
+b1_19,1_hochdeutsch,fleurs,16.7,16.7,22.2,22.2,22.2,22.2,16.7,16.7,11.1,11.1
+b1_20,1_hochdeutsch,fleurs,0.0,0.0,28.6,28.6,23.8,23.8,4.8,4.8,0.0,0.0
+b2_01,2_denglisch,edge-tts (de-DE-ChristophNeural),8.3,8.3,58.3,58.3,50.0,50.0,8.3,8.3,8.3,8.3
+b2_02,2_denglisch,edge-tts (de-DE-TanjaNeural),0.0,0.0,50.0,50.0,20.0,20.0,0.0,0.0,0.0,0.0
+b2_03,2_denglisch,edge-tts (de-DE-ChristophNeural),0.0,0.0,36.4,36.4,18.2,18.2,9.1,9.1,0.0,0.0
+b2_04,2_denglisch,edge-tts (de-DE-TanjaNeural),15.4,15.4,23.1,23.1,23.1,23.1,15.4,15.4,0.0,0.0
+b2_05,2_denglisch,edge-tts (de-DE-ChristophNeural),31.2,31.2,37.5,37.5,31.2,31.2,25.0,25.0,12.5,12.5
+b2_06,2_denglisch,edge-tts (de-DE-TanjaNeural),11.8,11.8,23.5,23.5,23.5,23.5,0.0,0.0,0.0,0.0
+b2_07,2_denglisch,edge-tts (de-DE-ChristophNeural),29.4,29.4,29.4,29.4,23.5,23.5,11.8,11.8,11.8,11.8
+b2_08,2_denglisch,edge-tts (de-DE-TanjaNeural),7.1,7.1,7.1,7.1,14.3,14.3,14.3,14.3,0.0,0.0
+b2_09,2_denglisch,edge-tts (de-DE-ChristophNeural),14.3,14.3,14.3,14.3,14.3,14.3,28.6,28.6,14.3,14.3
+b2_10,2_denglisch,edge-tts (de-DE-TanjaNeural),0.0,0.0,23.5,23.5,11.8,11.8,23.5,23.5,17.6,17.6
+b2_11,2_denglisch,edge-tts (de-DE-ChristophNeural),0.0,0.0,0.0,0.0,14.3,14.3,14.3,14.3,7.1,7.1
+b2_12,2_denglisch,edge-tts (de-DE-TanjaNeural),5.9,5.9,17.6,17.6,5.9,5.9,0.0,0.0,5.9,5.9
+b2_13,2_denglisch,edge-tts (de-DE-ChristophNeural),13.3,13.3,46.7,46.7,46.7,46.7,20.0,20.0,0.0,0.0
+b2_14,2_denglisch,edge-tts (de-DE-TanjaNeural),13.3,13.3,26.7,26.7,20.0,20.0,6.7,6.7,6.7,6.7
+b3_01,3_zahlen,edge-tts (de-DE-ChristophNeural),0.0,15.4,45.5,61.5,18.2,38.5,0.0,23.1,0.0,0.0
+b3_02,3_zahlen,edge-tts (de-DE-TanjaNeural),0.0,9.1,30.0,54.5,10.0,36.4,20.0,18.2,10.0,9.1
+b3_03,3_zahlen,edge-tts (de-DE-ChristophNeural),0.0,0.0,9.1,7.1,0.0,0.0,0.0,0.0,0.0,0.0
+b3_04,3_zahlen,edge-tts (de-DE-TanjaNeural),0.0,0.0,50.0,60.0,10.0,30.0,0.0,0.0,0.0,20.0
+b3_05,3_zahlen,edge-tts (de-DE-ChristophNeural),0.0,0.0,7.1,6.2,14.3,12.5,0.0,0.0,0.0,0.0
+b3_06,3_zahlen,edge-tts (de-DE-TanjaNeural),0.0,0.0,81.8,83.3,0.0,41.7,0.0,0.0,0.0,16.7
+b3_07,3_zahlen,edge-tts (de-DE-ChristophNeural),15.4,13.3,38.5,33.3,38.5,33.3,23.1,6.7,23.1,13.3
+b3_08,3_zahlen,edge-tts (de-DE-TanjaNeural),0.0,0.0,80.0,80.0,20.0,20.0,0.0,0.0,20.0,20.0
+b3_09,3_zahlen,edge-tts (de-DE-ChristophNeural),0.0,18.2,10.0,9.1,0.0,18.2,0.0,18.2,0.0,18.2
+b3_10,3_zahlen,edge-tts (de-DE-TanjaNeural),0.0,13.3,35.7,40.0,21.4,33.3,0.0,0.0,0.0,0.0
+b3_11,3_zahlen,edge-tts (de-DE-ChristophNeural),0.0,0.0,8.3,30.8,25.0,46.2,0.0,0.0,0.0,0.0
+b3_12,3_zahlen,edge-tts (de-DE-TanjaNeural),0.0,0.0,7.7,5.9,15.4,11.8,0.0,0.0,0.0,0.0
+b3_13,3_zahlen,edge-tts (de-DE-ChristophNeural),0.0,0.0,58.3,76.9,0.0,30.8,8.3,15.4,8.3,15.4
+b3_14,3_zahlen,edge-tts (de-DE-TanjaNeural),12.5,12.5,68.8,68.8,68.8,68.8,68.8,68.8,12.5,12.5
+b4_01,4_telefon,fleurs+ffmpeg,27.8,27.8,94.4,94.4,661.1,661.1,61.1,61.1,27.8,27.8
+b4_02,4_telefon,fleurs+ffmpeg,10.5,10.5,100.0,100.0,89.5,89.5,10.5,10.5,5.3,5.3
+b4_03,4_telefon,fleurs+ffmpeg,23.1,23.1,107.7,107.7,61.5,61.5,38.5,38.5,19.2,19.2
+b4_04,4_telefon,fleurs+ffmpeg,35.3,35.3,100.0,100.0,141.2,141.2,70.6,70.6,23.5,23.5
+b4_05,4_telefon,fleurs+ffmpeg,18.8,18.8,143.8,143.8,87.5,87.5,75.0,75.0,31.2,31.2
+b4_06,4_telefon,fleurs+ffmpeg,0.0,0.0,141.7,141.7,83.3,83.3,16.7,16.7,0.0,0.0
+b4_07,4_telefon,fleurs+ffmpeg,30.3,30.3,97.0,97.0,66.7,66.7,27.3,27.3,18.2,18.2
+b4_08,4_telefon,fleurs+ffmpeg,26.9,26.9,92.3,92.3,57.7,57.7,26.9,26.9,15.4,15.4
+b4_09,4_telefon,fleurs+ffmpeg,25.8,25.8,122.6,122.6,67.7,67.7,22.6,22.6,12.9,12.9
+b4_10,4_telefon,fleurs+ffmpeg,47.6,47.6,95.2,95.2,152.4,152.4,61.9,61.9,23.8,23.8
+b4_11,4_telefon,fleurs+ffmpeg,21.4,21.4,50.0,50.0,42.9,42.9,14.3,14.3,0.0,0.0
+b4_12,4_telefon,fleurs+ffmpeg,14.3,14.3,78.6,78.6,71.4,71.4,50.0,50.0,14.3,14.3
+b4_13,4_telefon,fleurs+ffmpeg,25.0,25.0,79.2,79.2,58.3,58.3,58.3,58.3,12.5,12.5
+b4_14,4_telefon,fleurs+ffmpeg,11.8,11.8,138.2,138.2,73.5,73.5,38.2,38.2,11.8,11.8
+b4_15,4_telefon,fleurs+ffmpeg,40.0,47.6,95.0,90.5,90.0,90.5,30.0,28.6,25.0,23.8
+b4_16,4_telefon,fleurs+ffmpeg,33.3,33.3,140.0,140.0,93.3,93.3,66.7,66.7,13.3,13.3
+b4_17,4_telefon,fleurs+ffmpeg,70.0,70.0,70.0,70.0,80.0,80.0,65.0,65.0,30.0,30.0
+b4_18,4_telefon,fleurs+ffmpeg,27.3,27.3,95.5,95.5,81.8,81.8,40.9,40.9,13.6,13.6
+b4_19,4_telefon,fleurs+ffmpeg,9.1,9.1,86.4,86.4,63.6,63.6,27.3,27.3,4.5,4.5
+b4_20,4_telefon,fleurs+ffmpeg,30.8,30.8,123.1,123.1,146.2,146.2,53.8,53.8,23.1,23.1
+leo_01,5_leo_sauber,leo-sprachmemo,15.0,15.0,45.0,45.0,60.0,60.0,25.0,25.0,10.0,10.0
+leo_02,5_leo_sauber,leo-sprachmemo,5.0,5.0,35.0,35.0,30.0,30.0,5.0,5.0,5.0,5.0
+leo_03,5_leo_sauber,leo-sprachmemo,0.0,0.0,25.0,25.0,5.0,5.0,10.0,10.0,0.0,0.0
+leo_04,5_leo_sauber,leo-sprachmemo,6.7,17.6,80.0,70.6,53.3,52.9,6.7,11.8,0.0,0.0
+leo_05,5_leo_sauber,leo-sprachmemo,0.0,4.5,22.2,27.3,16.7,18.2,11.1,13.6,5.6,4.5
+leo_06,5_leo_sauber,leo-sprachmemo,4.3,4.3,43.5,43.5,21.7,21.7,4.3,4.3,0.0,0.0
+leo_01_tel,6_leo_telefon,leo-sprachmemo+ffmpeg,55.0,55.0,85.0,85.0,80.0,80.0,85.0,85.0,125.0,125.0
+leo_02_tel,6_leo_telefon,leo-sprachmemo+ffmpeg,45.0,45.0,110.0,115.0,100.0,100.0,65.0,65.0,20.0,20.0
+leo_03_tel,6_leo_telefon,leo-sprachmemo+ffmpeg,25.0,25.0,115.0,115.0,100.0,100.0,85.0,85.0,0.0,0.0
+leo_04_tel,6_leo_telefon,leo-sprachmemo+ffmpeg,53.3,52.9,180.0,188.2,213.3,194.1,106.7,100.0,26.7,29.4
+leo_05_tel,6_leo_telefon,leo-sprachmemo+ffmpeg,33.3,31.8,100.0,100.0,316.7,495.5,33.3,31.8,16.7,13.6
+leo_06_tel,6_leo_telefon,leo-sprachmemo+ffmpeg,69.6,69.6,247.8,247.8,100.0,100.0,78.3,78.3,47.8,47.8

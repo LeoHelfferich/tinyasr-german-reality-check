@@ -1,0 +1,105 @@
+{
+ "model": "faster-whisper-tiny-int8",
+ "threads": 4,
+ "beam_size": 5,
+ "load_s": 0.19315102900145575,
+ "peak_rss_kb": 302572,
+ "items": [
+  {
+   "id": "b1_01",
+   "text": "Der marokanische Sultanbaute sich statt als der LB da wieder auf und sie wurde von Spanischen Händeln die dort Handelstützpunkte einrichteten Kassablanker genannt.",
+   "infer_s": 0.31870672600052785,
+   "audio_s": 8.58
+  },
+  {
+   "id": "b1_02",
+   "text": "Zunächst einmal tragen die meisten Reiter reidstiefel mit einem Absatz und einer glatten reidstschmal hinzule.",
+   "infer_s": 0.43763419400784187,
+   "audio_s": 8.28
+  },
+  {
+   "id": "b1_03",
+   "text": "Ihre diesliche Plinierte Abwehr, Ballkontrolle und Excellentes Teamburg, zeichneten Sie aus und machten klar, dass dies das Team war, dass man besiegen musste.",
+   "infer_s": 0.31349240100826137,
+   "audio_s": 13.62
+  },
+  {
+   "id": "b1_04",
+   "text": "Verkehrsfluss ist die Untersuchung der Bewegung einzelner Fahrer und Fahrzeuge zwischen zwei Punkten und der Interaktionen, die zwischen beiden Stadt finden.",
+   "infer_s": 0.3166498530044919,
+   "audio_s": 11.58
+  },
+  {
+   "id": "b2_01",
+   "text": "Wir mörchen den Polenrequest, sobald die CREC die Pipeline-Koinest.",
+   "infer_s": 0.30008517499663867,
+   "audio_s": 5.208
+  },
+  {
+   "id": "b2_02",
+   "text": "Der Kubernetes-Kluster entsteht in die Plument braucht noch ein Update.",
+   "infer_s": 0.28401173900056165,
+   "audio_s": 5.088
+  },
+  {
+   "id": "b2_03",
+   "text": "Nach der RG-Ballorzion besprechen wir die Ergebnisse im Sprintreview.",
+   "infer_s": 0.2582889290060848,
+   "audio_s": 4.992
+  },
+  {
+   "id": "b2_04",
+   "text": "Die neue Lösung muss die SK-Fokonform sein, bevor wir sie bei Kunden ausrollen.",
+   "infer_s": 0.27693714600172825,
+   "audio_s": 6.504
+  },
+  {
+   "id": "b3_01",
+   "text": "Die Rechnung beträgt 14.350 Euro und 80 Cent und ist bis zum Monats Ende Fällig.",
+   "infer_s": 0.2980789709981764,
+   "audio_s": 7.872
+  },
+  {
+   "id": "b3_02",
+   "text": "Der Termin ist am dritten Januar 2007 und 20, um 8 Uhr 45.",
+   "infer_s": 0.28152127099747304,
+   "audio_s": 6.12
+  },
+  {
+   "id": "b3_03",
+   "text": "Bitte installieren sie Version 3.410.2, die verfügbarkeit liegt bei 9 und 90,95 Prozent.",
+   "infer_s": 0.27423510800872464,
+   "audio_s": 9.36
+  },
+  {
+   "id": "b3_04",
+   "text": "Das ticket 8 und 40.291 geht an die Postlarzahl 9152 in Erlangen.",
+   "infer_s": 0.29369686599238776,
+   "audio_s": 8.136
+  },
+  {
+   "id": "b4_01",
+   "text": "Es gibt auch alle Gdannes, was im Wasser fahren. Jetzt haben wir auch alle Gdannes wieder hier, weil ich nicht das Wasser fahren.",
+   "infer_s": 0.9160143119952409,
+   "audio_s": 11.16
+  },
+  {
+   "id": "b4_02",
+   "text": "Seit der Gründung von Achtung ist 1630, Paraguay-Kundung, hier von seinen individieren Charaktionsanlagen, die sich zu überladen.",
+   "infer_s": 1.4244630430039251,
+   "audio_s": 9.96
+  },
+  {
+   "id": "b4_03",
+   "text": "Während des Venedral beleden wir dann in die Lisse und der Fettkante wird ein�ftig zusammen in der Stadt zu sehen, die Kofeßung herzielen, zu schuhe, kann man sich in der Lologie zu lassen.",
+   "infer_s": 2.085128202001215,
+   "audio_s": 11.58
+  },
+  {
+   "id": "b4_04",
+   "text": "Ich weite Bindung her, wie er miteinander ist, man gibt's alle wie laut Form von dem Hochschule, die lieben für die Stadt Bindern können.",
+   "infer_s": 1.0279310339974472,
+   "audio_s": 7.32
+  }
+ ]
+}

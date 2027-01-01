@@ -1,0 +1,15 @@
+id,block,model,ref_words_numnorm,hyp_words_numnorm,wer_numnorm_pct
+b3_06,3_zahlen,faster-whisper tiny float32,11,17,81.8
+b3_08,3_zahlen,faster-whisper tiny float32,10,16,80.0
+b3_14,3_zahlen,faster-whisper tiny float32,16,25,68.8
+b3_14,3_zahlen,faster-whisper base float32,16,25,68.8
+b3_14,3_zahlen,faster-whisper small float32,16,25,68.8
+b4_01,4_telefon,faster-whisper base float32,18,121,661.1
+b4_04,4_telefon,faster-whisper base float32,17,26,141.2
+b4_06,4_telefon,faster-whisper tiny float32,12,23,141.7
+b4_10,4_telefon,faster-whisper base float32,21,35,152.4
+b4_16,4_telefon,faster-whisper tiny float32,15,25,140.0
+leo_04_tel,6_leo_telefon,faster-whisper tiny float32,15,28,180.0
+leo_04_tel,6_leo_telefon,faster-whisper base float32,15,34,213.3
+leo_05_tel,6_leo_telefon,faster-whisper base float32,18,62,316.7
+leo_06_tel,6_leo_telefon,faster-whisper tiny float32,23,57,247.8

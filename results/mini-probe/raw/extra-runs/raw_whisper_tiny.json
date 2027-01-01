@@ -1,0 +1,105 @@
+{
+ "model": "faster-whisper-tiny-int8",
+ "threads": 4,
+ "beam_size": 5,
+ "load_s": 0.20786381600191817,
+ "peak_rss_kb": 267560,
+ "items": [
+  {
+   "id": "b1_01",
+   "text": "Der marokanische Sultanbaute sich statt als der LB da wieder auf und sie wurde von Spanschenhändeln die dort Handelstützpunkte ein richteten Casablanker genannt.",
+   "infer_s": 0.3446297750051599,
+   "audio_s": 8.58
+  },
+  {
+   "id": "b1_02",
+   "text": "Zunächst einmal tragen die meisten Reiter reidstiefel mit einem Absatz und einer glatten reidstschmal hinzule.",
+   "infer_s": 0.46345184299570974,
+   "audio_s": 8.28
+  },
+  {
+   "id": "b1_03",
+   "text": "Ihre dieslicheplinierte Abwehr, Ballkontrolle und Excellentes Teamburg, zeichneten Sie aus und machten klar, dass dies das Team war, dass man besiegen musste.",
+   "infer_s": 0.32905023198691197,
+   "audio_s": 13.62
+  },
+  {
+   "id": "b1_04",
+   "text": "Verkehrsfluss ist die Untersuchung der Bewegung einzelner Fahrer und Fahrzeuge zwischen zwei Punkten und der Interaktionen, die zwischen beiden Stadt finden.",
+   "infer_s": 0.304422622997663,
+   "audio_s": 11.58
+  },
+  {
+   "id": "b2_01",
+   "text": "Wir mörchen den Polenrequest, sobald die CREC die Pipeline-Koinest.",
+   "infer_s": 0.29716873400320765,
+   "audio_s": 5.208
+  },
+  {
+   "id": "b2_02",
+   "text": "Der Kubernetes-Kluster entsteht in die Plument braucht noch ein Update.",
+   "infer_s": 0.2593722860037815,
+   "audio_s": 5.088
+  },
+  {
+   "id": "b2_03",
+   "text": "Nach der RG-Ballorzion besprechen wir die Ergebnisse im Sprintreview.",
+   "infer_s": 0.2988698200060753,
+   "audio_s": 4.992
+  },
+  {
+   "id": "b2_04",
+   "text": "Die neue Lösung muss die SK-Fokonform sein, bevor wir sie bei Kunden ausrollen.",
+   "infer_s": 0.30134152399841696,
+   "audio_s": 6.504
+  },
+  {
+   "id": "b3_01",
+   "text": "Die Rechnung beträgt 14.350 Euro und 80 Cent und ist bis zum Monats Ende Fällig.",
+   "infer_s": 0.26748022899846546,
+   "audio_s": 7.872
+  },
+  {
+   "id": "b3_02",
+   "text": "Der Termin ist am dritten Januar 2007 und 20, um 8 Uhr 45.",
+   "infer_s": 0.2582379360101186,
+   "audio_s": 6.12
+  },
+  {
+   "id": "b3_03",
+   "text": "Bitte installieren sie Version 3.410.2, die verfügbarkeit liegt bei 9 und 90,9%",
+   "infer_s": 0.2857318950118497,
+   "audio_s": 9.36
+  },
+  {
+   "id": "b3_04",
+   "text": "Das ticket 8 und 40.291 geht an die Post-Latzahlen 9152 in Er irlangen.",
+   "infer_s": 0.29240716400090605,
+   "audio_s": 8.136
+  },
+  {
+   "id": "b4_01",
+   "text": "Es gibt auch alle Gdannes, was in zwei Jahren. Wir sind vorhin in der Welt, wie wir hier in den Zübassen haben.",
+   "infer_s": 0.2929799669946078,
+   "audio_s": 11.16
+  },
+  {
+   "id": "b4_02",
+   "text": "Seit der Gründung von Achtung ist 1613, Paraguay-Kundung, hier von seinen individuellen Charaktionsanlagen wie C-C-Loverland.",
+   "infer_s": 0.3115101190051064,
+   "audio_s": 9.96
+  },
+  {
+   "id": "b4_03",
+   "text": "Während des von der Maubel-Leidung organisiert unabhängig setz-Kontext wird ein�ftig zusammen in der Satz-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-Kontext-",
+   "infer_s": 0.7119081760029076,
+   "audio_s": 11.58
+  },
+  {
+   "id": "b4_04",
+   "text": "Ich weite Bindung her, wie er miteinander ist, man gibt's alle wie laut Form von dem Hochschule, die lieben für die Stadt Bindern können.",
+   "infer_s": 0.33998655900359154,
+   "audio_s": 7.32
+  }
+ ]
+}

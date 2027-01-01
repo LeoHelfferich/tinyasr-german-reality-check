@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-30",
+  "hardware": {
+    "machine": "8-vCPU x86 virtual machine",
+    "cpu": "Intel Xeon (KVM guest)",
+    "logical_cpus": 8,
+    "ram": "15 GiB",
+    "swap": "none",
+    "threads_per_model": 4,
+    "note": "The VM was partly busy with other processes during the runs. Speed figures are indicative only."
+  },
+  "software": {
+    "python": "3.12.16",
+    "ffmpeg": "7.1.6",
+    "rust": "1.101.0",
+    "faster_whisper": "1.2.1",
+    "ctranslate2": "4.9.5",
+    "edge_tts": "7.4.3",
+    "python_packages": "requirements.txt"
+  },
+  "models": {
+    "tinyasr": {
+      "upstream": "https://github.com/dkaraush/tinyasr",
+      "upstream_commit": "c2e03f26442ab2e4b9e14c3919a85eede2f86d84",
+      "model_source": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "model_file": "fr-de.tzf",
+      "vad_file": "silero_vad.onnx",
+      "language": "de",
+      "beam": "default (4)",
+      "fr_de_tzf_gz_sha256": "bad824503ae2250abab9004e36e863746e540209e01200a2294314e185a6b226",
+      "silero_vad_onnx_gz_sha256": "4f4fd094f7d05a852d037c5c190c91fd2c0b87047f4f788da63ad7322e7fbc13"
+    },
+    "whisper": {
+      "models": ["Systran/faster-whisper-tiny", "Systran/faster-whisper-base", "Systran/faster-whisper-small", "Systran/faster-whisper-large-v3-turbo"],
+      "language": "de",
+      "beam_size": 5,
+      "temperature": 0.0,
+      "compute_type_full_run": "float32",
+      "compute_types_mini_probe": ["int8", "float32"]
+    }
+  },
+  "seeds": {
+    "fleurs_selection": 20261230,
+    "degradation_noise": 20261230
+  },
+  "audio": {
+    "format": "16 kHz mono WAV, PCM 16-bit",
+    "full_run_clips": 80,
+    "full_run_total_audio_s": 705.6,
+    "mini_probe_clips": 16,
+    "mini_probe_total_audio_s": 135.4,
+    "author_audio_published": false
+  },
+  "full_run_load_average": {
+    "note": "Output of uptime recorded by scripts/full-run/run_all.sh during the full run: 1-minute, 5-minute and 15-minute load average.",
+    "samples": [
+      {"after": "start", "load": [1.53, 1.71, 1.55]},
+      {"after": "TinyASR", "load": [2.07, 1.82, 1.59]},
+      {"after": "Whisper tiny", "load": [3.88, 2.34, 1.77]},
+      {"after": "Whisper base", "load": [5.16, 2.99, 2.04]},
+      {"after": "Whisper small", "load": [4.73, 3.78, 2.51]},
+      {"after": "Whisper large-v3-turbo", "load": [4.52, 4.16, 3.25]}
+    ]
+  },
+  "full_run_model_load_s": {
+    "faster-whisper tiny float32": 0.238,
+    "faster-whisper base float32": 0.396,
+    "faster-whisper small float32": 1.189,
+    "faster-whisper large-v3-turbo float32": 3.874
+  }
+}

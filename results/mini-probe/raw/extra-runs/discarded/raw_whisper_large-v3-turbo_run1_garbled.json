@@ -1,0 +1,105 @@
+{
+ "model": "faster-whisper-large-v3-turbo-int8",
+ "threads": 4,
+ "beam_size": 5,
+ "load_s": 2.454570961999707,
+ "peak_rss_kb": 2184404,
+ "items": [
+  {
+   "id": "b1_01",
+   "text": "Der marokkanische Sultan baute die Stadt als Daelbeda wieder auf undynthie wurde von spanischen Händlern, die dort Handelsstützpunkte einrichteten, Casablanca genannttain.",
+   "infer_s": 2.967171241994947,
+   "audio_s": 8.58
+  },
+  {
+   "id": "b1_02",
+   "text": "",
+   "infer_s": 7.56815327599179,
+   "audio_s": 8.28
+  },
+  {
+   "id": "b1_03",
+   "text": "Ihre disziplinierte Abwehr, Ballkontrolle und exzellentes Teamwork zeichneten sie aus und machten klar, dass dies das Team war, das man besiegen musste.",
+   "infer_s": 2.863577743002679,
+   "audio_s": 13.62
+  },
+  {
+   "id": "b1_04",
+   "text": "I-M-P-G-D-F-G-D-G-F-D-G-D-D-G-D-D-G-D-G-D-D-G-D-G�심히--D-D-D-D-D-D-G-D-G-D-G-D-D-G-D-G-D-G-D-D-G-D-grunts--D!!\"-).-D-G--D",
+   "infer_s": 6.4505021150107495,
+   "audio_s": 11.58
+  },
+  {
+   "id": "b2_01",
+   "text": "Kostet gibt's Kostet gibt's Kostet gibt's",
+   "infer_s": 8.22891389200231,
+   "audio_s": 5.208
+  },
+  {
+   "id": "b2_02",
+   "text": "Der Kubernetes-Cluster im Staging Deployment braucht noch ein Update.",
+   "infer_s": 2.8068279220024124,
+   "audio_s": 5.088
+  },
+  {
+   "id": "b2_03",
+   "text": "Nach der RAG Evaluation besprechen wir die Ergebnisse im Sprint Review.",
+   "infer_s": 2.789203536012792,
+   "audio_s": 4.992
+  },
+  {
+   "id": "b2_04",
+   "text": "die neue Lösung muss die Eskefo-Konform sein, bevor wir sie bei Kunden ausrollen. ... ... ... ... ... ... ... ... ... ...",
+   "infer_s": 2.9574051030067494,
+   "audio_s": 6.504
+  },
+  {
+   "id": "b3_01",
+   "text": "Die Rechnung beträgt 14.350,80 Euro und ist bis zum Monatsende fällig.",
+   "infer_s": 2.8295695909910137,
+   "audio_s": 7.872
+  },
+  {
+   "id": "b3_02",
+   "text": "Der Termin ist am 3. Januar 2027 um 8.45 Uhr.",
+   "infer_s": 2.8615135599975474,
+   "audio_s": 6.12
+  },
+  {
+   "id": "b3_03",
+   "text": "Bitte installieren Sie Version 3.14.2, die Verzehrt-Sehrt-Sehrt-Sehrt-Sehrt 5%.",
+   "infer_s": 2.990459736000048,
+   "audio_s": 9.36
+  },
+  {
+   "id": "b3_04",
+   "text": "Das Ticket 48.291 geht an die Postleitzahl 91052 in Erlangen.",
+   "infer_s": 2.844452834004187,
+   "audio_s": 8.136
+  },
+  {
+   "id": "b4_01",
+   "text": "Er griff auch alles an, was im Wasser kam. Selbst ein roter dinosaurier wie der Tier war ihm nicht gewachsen.",
+   "infer_s": 2.969408046992612,
+   "audio_s": 11.16
+  },
+  {
+   "id": "b4_02",
+   "text": "Seit der Gründung von Avention in 1537 ist es Paraguay gelungen, viel von seinem indigenen Charakter und seiner Identität zu bewahren.",
+   "infer_s": 2.8281455999967875,
+   "audio_s": 9.96
+  },
+  {
+   "id": "b4_03",
+   "text": "Während des von der Maubewegung organisierten Unabhängigkeitskampfes führte eine Friedensversammlung in der Stadtbegründung des obersten Häusens zu Pua Tamathese Nealofi III.",
+   "infer_s": 2.9260352280107327,
+   "audio_s": 11.58
+  },
+  {
+   "id": "b4_04",
+   "text": "Reagieren miteinander und formen Kristalle, die laut Vorfahren der Hochschule die Nierentätigkeit behindern können.",
+   "infer_s": 3.0269449819898,
+   "audio_s": 7.32
+  }
+ ]
+}

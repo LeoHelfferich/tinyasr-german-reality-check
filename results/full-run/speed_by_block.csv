@@ -1,0 +1,6 @@
+model,1_hochdeutsch_speed_x,2_denglisch_speed_x,3_zahlen_speed_x,4_telefon_speed_x,5_leo_sauber_speed_x,6_leo_telefon_speed_x
+TinyASR fr-de INT4,60.688,58.267,61.738,59.387,57.905,58.177
+faster-whisper tiny float32,25.875,18.203,25.126,22.064,24.734,18.413
+faster-whisper base float32,13.903,10.546,14.757,11.871,13.954,10.904
+faster-whisper small float32,4.608,3.255,4.381,4.167,4.058,3.930
+faster-whisper large-v3-turbo float32,1.446,0.933,1.270,1.464,1.363,1.272

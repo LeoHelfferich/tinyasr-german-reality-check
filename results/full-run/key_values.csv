@@ -1,0 +1,6 @@
+model,b3_hits,b3_total,leo_clean_hits,leo_clean_total,leo_tel_hits,leo_tel_total
+TinyASR fr-de INT4,35,35,8,8,3,8
+faster-whisper tiny float32,17,35,3,8,1,8
+faster-whisper base float32,30,35,4,8,1,8
+faster-whisper small float32,34,35,6,8,3,8
+faster-whisper large-v3-turbo float32,34,35,8,8,6,8

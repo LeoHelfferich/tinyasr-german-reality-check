@@ -1,0 +1,105 @@
+{
+ "model": "faster-whisper-large-v3-turbo-int8",
+ "threads": 4,
+ "beam_size": 5,
+ "load_s": 2.460208889999194,
+ "peak_rss_kb": 2060160,
+ "items": [
+  {
+   "id": "b1_01",
+   "text": "Der marokkanische Sultan baute die Stadt als Daelbeda wieder auf und sie wurde von spanischen Händlern, die dort Handelsstützpunkte einrichteten, Casablanca genannt.",
+   "infer_s": 3.1228239910124103,
+   "audio_s": 8.58
+  },
+  {
+   "id": "b1_02",
+   "text": "Zunächst einmal tragen die meisten Reitstiefel mit einem Absatz und einer glatten, recht schmalen Sohle.",
+   "infer_s": 3.1012063920061337,
+   "audio_s": 8.28
+  },
+  {
+   "id": "b1_03",
+   "text": "Ihre disziplinierte Abwehr, Ballkontrolle und exzellentes Teamwork zeichneten sie aus und machten klar, dass dies das Team war, das man besiegen musste.",
+   "infer_s": 2.987206882011378,
+   "audio_s": 13.62
+  },
+  {
+   "id": "b1_04",
+   "text": "Herzfluss ist die Untersuchung der Bewegung einzelner Fahrer und Fahrzeugen zwischen zwei Punkten und der Interaktionen, die zwischen beiden stattfinden.",
+   "infer_s": 2.978791938003269,
+   "audio_s": 11.58
+  },
+  {
+   "id": "b2_01",
+   "text": "Wir merchen den Pull-Request, sobald die CI-CD-Pipeline grün ist.",
+   "infer_s": 2.925893473002361,
+   "audio_s": 5.208
+  },
+  {
+   "id": "b2_02",
+   "text": "Der Kubernetes-Cluster im Staging Deployment braucht noch ein Update.",
+   "infer_s": 2.951460747004603,
+   "audio_s": 5.088
+  },
+  {
+   "id": "b2_03",
+   "text": "Nach der RAG Evaluation besprechen wir die Ergebnisse im Sprint Review.",
+   "infer_s": 2.7234244020073675,
+   "audio_s": 4.992
+  },
+  {
+   "id": "b2_04",
+   "text": "Die neue Lösung muss DSGVO-konform sein, bevor wir sie bei Kunden ausrollen.",
+   "infer_s": 2.8072002560074907,
+   "audio_s": 6.504
+  },
+  {
+   "id": "b3_01",
+   "text": "Die Rechnung beträgt 14.350,80 Euro und ist bis zum Monatsende fällig.",
+   "infer_s": 2.8657618860015646,
+   "audio_s": 7.872
+  },
+  {
+   "id": "b3_02",
+   "text": "Der Termin ist am 3. Januar 2027 um 8 Uhr 45.",
+   "infer_s": 2.721811625000555,
+   "audio_s": 6.12
+  },
+  {
+   "id": "b3_03",
+   "text": "Bitte installieren Sie Version 3.14.2, die Verfügbarkeit liegt bei 99,95%.",
+   "infer_s": 2.774221869010944,
+   "audio_s": 9.36
+  },
+  {
+   "id": "b3_04",
+   "text": "Das Ticket 48.291 geht an die Postleitzahl 91052 in Erlangen.",
+   "infer_s": 2.996499839995522,
+   "audio_s": 8.136
+  },
+  {
+   "id": "b4_01",
+   "text": "Er griff auch alles an, was im Wasser kam. Selbst ein roter dinosaurier wie der Tier war ihm nicht gewachsen.",
+   "infer_s": 2.909890130002168,
+   "audio_s": 11.16
+  },
+  {
+   "id": "b4_02",
+   "text": "Seit der Gründung von Avention in 1537 ist es Paraguay gelungen, viel von seinen indigenen Charakter und seiner Identität zu bewahren.",
+   "infer_s": 2.82107559099677,
+   "audio_s": 9.96
+  },
+  {
+   "id": "b4_03",
+   "text": "Während desśniepleasant Mauerbewegungen organisierten Unabhängigkeitskampfes führte eine politische Versammlung in der Stadtsbegründung des obersten Häufens zu Pua Tamarcese in Nealofi III.",
+   "infer_s": 2.9697934499999974,
+   "audio_s": 11.58
+  },
+  {
+   "id": "b4_04",
+   "text": "Die zwei Verbindungen reagieren miteinander und formen Kristalle, die laut Vorfahren der Hochschule die Nieren-Türichkeit behindern.",
+   "infer_s": 2.993135786993662,
+   "audio_s": 7.32
+  }
+ ]
+}
